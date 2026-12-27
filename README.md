@@ -92,6 +92,10 @@ The JS suite compares both time directions to matrix multiplication for every sm
 
 Each mask uses the least significant bit first for (0,1), (0,2), …, (0,n−1), (1,2), …, (n−2,n−1). Masks are unsigned integers below 2^m. Branch is another pair or null. A null branch mirrors the reference in the viewer until edited. The CLI emits a single snapshot except for census, help and trace. Trace emits newline-delimited snapshots including the start, with an additional difference field. Time labels must be safe JS integers. No stored history is required for reverse stepping.
 
+## Research notes
+
+[Both sides of the experiment](notes/both-sides-of-the-experiment.md) asks what observers could infer about the purpose of their own universe once they begin building universes themselves. This is a thought experiment.
+
 ## Next question
 
 Can a small, precisely specified observable recover after a perturbation while the missing information travels elsewhere? Compare the observed recovery time to shuffled observation sets of the same size, record the remaining differences in the full pair, and reject interpretations explained by the idle exchange or by a simple site renaming. This experiment is open.
