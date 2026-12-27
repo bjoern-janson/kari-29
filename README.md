@@ -1,0 +1,91 @@
+# Universe Generator
+
+**How much structure can a reversible law produce when only the relationships change?**
+
+Liquid Wood Labs · Experiment 01 · 27 December 2026
+
+This is a finite mathematical universe. The only changing data are two successive sets of links. There are no coordinates in the equations. Every pair of sites follows the same rule. A snapshot is enough to reconstruct either direction of time exactly.
+
+## Try it
+
+[Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
+
+1. Choose **Example**. The right history differs by a single link, 0–1.
+2. Press **+168**. The reference has the same two-frame shape with the sites renamed. Its masks have changed from (21, 157) to (416, 482). Press four more times. The exact reference returns at 840. The branch has its own orbit.
+3. **Restore start**, play backward, pause, edit a branch link and step forward. Editing defines a different history at the displayed tick. Backward play reconstructs that history's past. Save JSON before editing to retain the original.
+4. Try the idle control. At alternating ticks the current graphs can look identical while the previous frames carry the entire difference.
+
+The counter compares labelled link bits across the two frames. A drawing on a circle does not imply a spatial dimension. New pair samples two masks with the browser's random generator. Save the masks for deterministic replay.
+
+## Specification
+
+There are n fixed, distinguishable sites and m = n(n−1)/2 possible undirected links. There are no loops or multiple links. At time t, write the previous and current graphs as P and C. For each distinct pair i,j, count the sites joined to both i and j in C. The law maps that count to one bit of a toggle mask F(C). All counts use the same unmodified C.
+
+```text
+forward  (P, C)  →  (C, P XOR F(C))
+backward (P, C)  →  (C XOR F(P), P)
+```
+
+XOR with the same mask twice cancels. No inversion of F is needed. A single graph omits P and generally admits many pasts. A complete snapshot includes the site count and law. Tick is a coordinate used for navigation and is excluded from orbit comparisons.
+
+| Law | Toggle when the shared-neighbor count is |
+|---|---|
+| odd | Odd |
+| one | Exactly one |
+| any | Positive |
+| even | Even, including zero |
+| idle | Never, so the two frames simply exchange places |
+
+The assumptions include a fixed population, an available bit for every possible pair, discrete synchronous time, two frames of memory, exact deterministic operations and a fixed law. In particular, even can create a link without an existing path. None of these choices is established as fundamental physics.
+
+## First exhaustive survey
+
+[Machine-readable results](results.json) · [Enumeration](census.js) · [Independent reverse census](verify.py)
+
+For each of five laws, every labelled ordered pair of graphs is visited exactly once for n = 2 through 5. There are 2^(2m) states per law and size. This totals **5,263,700 state–law pairs**. The results count cycles, not samples. A period is the smallest positive return time of the ordered pair.
+
+| Law | Longest period at n=5 | Example pair | Same example up to renaming |
+|---|---:|---|---:|
+| odd | 472 | 3, 169 | 236 |
+| one | 792 | 21, 470 | 132 |
+| any | 840 | 21, 157 | 168 |
+| even | 1,386 | 3, 235 | 231 |
+| idle | 2 | 0, 1 | 2 |
+
+The witness is the first state encountered on a longest orbit in ascending order of P × 2^m + C. The last column is its first recurrence under any single permutation applied to both frames. It is not a maximum over all shapes. These rules commute with site renaming because a bijection preserves the number of common neighbors. A labelled cycle may therefore traverse the same shapes repeatedly. Long period alone is weak evidence for interesting structure.
+
+**Two constraints on what can emerge**
+
+- Every orbit is a cycle from its first step. In a finite bijection, two histories cannot merge into a single full state. Any apparent repair after damage must leave a difference somewhere or depend on an external intervention. A future repair experiment should specify what is allowed to remain different.
+- Under odd, one, any and idle, the connected components of the **union of both frames** are invariant. Every new link either existed in the previous frame or joins sites with a common neighbor in the current one. Components cannot merge. Applying the same argument backward rules out splitting. A single frame can still fragment. Even breaks the premise by admitting zero shared neighbors.
+
+**One-link interventions.** At four sites each law has 4,096 states and six possible current-link flips per state. For all 24,576 perturbations per law the response4 table sums the number of differing bits across both frames at ticks 0–8. Divide by trials to get the mean. At tick 3 the odd law averages 4.71875 differing bits out of 12. Idle stays at one. This measures sensitivity to an edit, with no ranking of usefulness. Odd and one necessarily agree through n=4 because a pair has at most two common neighbors.
+
+## Run and verify
+
+Use Node.js 20+ for the CLI and tests. The optional second implementation uses Python 3.10+. No third-party dependencies. Tested with Node 24 and Python 3.12.
+
+```sh
+node --test test.js
+python3 verify.py
+node census.js
+node cli.js census 5 any
+node cli.js new 5 any 21 157 > start.json
+node cli.js step 168 start.json
+node cli.js step -168 start.json | node cli.js step 168
+node cli.js flip 0 1 start.json | node cli.js trace 8
+```
+
+The JS suite compares both time directions to matrix multiplication for every small state, samples larger systems and checks replay, branching, invalid inputs, saved results and witness periods. The Python check uses sets of neighbors and reverse traversal to verify the cycle histograms. It does not check the browser or the intervention table. Exhaustive enumeration stops at five sites because six would already require 1,073,741,824 states per law. Interactive play supports 2–8 sites. CLI steps run one at a time with no general fast-forward shortcut.
+
+## Snapshot format
+
+```json
+{"format":"ug/1","n":5,"law":"any","tick":0,"state":[21,157],"branch":[21,156]}
+```
+
+Each mask uses the least significant bit first for (0,1), (0,2), …, (0,n−1), (1,2), …, (n−2,n−1). Masks are unsigned integers below 2^m. Branch is another pair or null. A null branch mirrors the reference in the viewer until edited. The CLI emits a single snapshot except for census, help and trace. Trace emits newline-delimited snapshots including the start, with an additional difference field. Time labels must be safe JS integers. No stored history is required for reverse stepping.
+
+## Next question
+
+Can a small, precisely specified observable recover after a perturbation while the missing information travels elsewhere? Compare the observed recovery time to shuffled observation sets of the same size, record the remaining differences in the full pair, and reject interpretations explained by the idle exchange or by a simple site renaming. This experiment is open.

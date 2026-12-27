@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universe Generator • Liquid Wood Labs</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="engine.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<header><b>LIQUID WOOD LABS</b><span>01 / RELATIONAL DYNAMICS</span></header>
+<main>
+<h1>Universe Generator</h1>
+<p>Change a single link. Run two histories forward or backward under the same law.</p>
+<div class="tools">
+<label>Sites<select id="sites"></select></label>
+<label>Shared neighbors<select id="law">
+<option value="odd">Odd count</option><option value="one">Exactly one</option>
+<option value="any" selected>At least one</option><option value="even">Even, including zero</option>
+<option value="idle">No toggles</option></select></label>
+<button id="new">New pair</button><button id="demo">Example</button>
+<button id="save">Save JSON</button><button id="load">Load JSON</button>
+<input hidden id="file" type="file" accept=".json,application/json">
+</div>
+<div class="panels">
+<section><h2>Reference <small id="leftStat"></small></h2><svg id="left" viewBox="0 0 360 294" role="img"></svg></section>
+<section><h2>Branch <small id="rightStat"></small></h2><svg id="right" viewBox="0 0 360 294" role="img"></svg></section>
+</div>
+<div class="legend"><span>━━ Current link</span><span>┄┄ Previous only</span><span>◆ Difference from other history</span></div>
+<div class="bar">
+<div><small>Tick</small><strong id="tick"></strong></div>
+<div><small>Different links · now</small><strong id="now"></strong></div>
+<div><small>Previous</small><strong id="past"></strong></div>
+<div><small>Full difference</small><strong id="full"></strong></div>
+</div>
+<div class="tools">
+<button id="home">Restore start</button>
+<button id="back">−1</button><button id="play" class="accent">Play</button><button id="next">+1</button><button id="jump" title="Advance 168 ticks, the example’s shape period">+168</button>
+<label>Direction<select id="dir"><option value="1">Forward</option><option value="-1">Backward</option></select></label>
+<label>Steps / s<select id="rate"><option>1</option><option selected>4</option><option>12</option><option>30</option></select></label>
+</div>
+<div class="tools">
+<label>Branch link<select id="link"></select></label>
+<button id="flip">Toggle link</button><button id="copy">Copy reference to branch</button>
+</div>
+<p id="status" role="status"></p>
+<details><summary>How to read this experiment</summary>
+<p>Each site is a label. The circle is a drawing choice. Each pair of sites counts shared neighbors in the current frame. When the rule matches, it toggles that pair in the previous frame to make the next one. Otherwise the previous link is copied.</p>
+<p>The two numbers above each graph encode its previous and current frames. Link bits start at the least significant bit in order 0–1, 0–2, …, 1–2, …. A solid line can also have been present previously. Color highlights a difference in the displayed link. The counters include missing links and differences hidden beneath solid lines.</p>
+<p>Changing the law starts a new experiment with the displayed frames at tick zero. Changing the site count generates a new pair. Editing creates a new starting snapshot for both histories at this tick. Backward play reconstructs the mathematical past of the edited state. Restore start returns to the last snapshot or edit. Save before editing to keep the previous experiment.</p></details>
+</main></body></html>
