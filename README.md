@@ -10,6 +10,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 03 · An embedded detector](experiments/observer/README.md)** Two extra sites can expose a hidden difference without changing the original link history.
 
+**[Experiment 04 · Searching for detectors](experiments/formation/README.md)** Search all five-site states for a detector without assigning any site a role in advance.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

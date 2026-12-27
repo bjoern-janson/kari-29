@@ -1,0 +1,407 @@
+[
+  {
+    "law": "odd",
+    "states": 1048576,
+    "cycles": 35358,
+    "cleanPerPair": 852,
+    "asymmetricCleanPerPair": 84,
+    "tick3": {
+      "assignments": 5760,
+      "passing": 5560,
+      "reachable": 18005,
+      "entries": 4205,
+      "exits": 4205,
+      "touchingCycles": 1890,
+      "alwaysCycles": 5,
+      "fixedPairCycles": 5,
+      "maxWait": 12,
+      "witness": {
+        "start": [
+          327,
+          171
+        ],
+        "hit": [
+          23,
+          11
+        ],
+        "period": 14,
+        "pair": 4
+      },
+      "asymmetricAssignments": 0
+    },
+    "by8": {
+      "assignments": 19620,
+      "passing": 19080,
+      "reachable": 21965,
+      "entries": 2765,
+      "exits": 2765,
+      "touchingCycles": 2450,
+      "alwaysCycles": 975,
+      "fixedPairCycles": 975,
+      "maxWait": 2,
+      "witness": {
+        "start": [
+          164,
+          167
+        ],
+        "hit": [
+          7,
+          23
+        ],
+        "period": 5,
+        "pair": 4
+      },
+      "asymmetricAssignments": 0
+    },
+    "pulse": {
+      "assignments": 270,
+      "passing": 270,
+      "reachable": 1170,
+      "entries": 180,
+      "exits": 180,
+      "touchingCycles": 150,
+      "alwaysCycles": 30,
+      "fixedPairCycles": 30,
+      "maxWait": 9,
+      "witness": {
+        "start": [
+          1,
+          62
+        ],
+        "hit": [
+          62,
+          1
+        ],
+        "period": 10,
+        "pair": 7
+      },
+      "asymmetricAssignments": 0
+    },
+    "unbounded": {
+      "assignments": 22320,
+      "passing": 21660,
+      "reachable": 21965,
+      "entries": 305,
+      "exits": 305,
+      "touchingCycles": 2450,
+      "alwaysCycles": 2235,
+      "fixedPairCycles": 2235,
+      "maxWait": 1,
+      "witness": {
+        "start": [
+          513,
+          28
+        ],
+        "hit": [
+          28,
+          1
+        ],
+        "period": 4,
+        "pair": 9
+      },
+      "asymmetricAssignments": 0
+    }
+  },
+  {
+    "law": "one",
+    "states": 1048576,
+    "cycles": 44270,
+    "cleanPerPair": 852,
+    "asymmetricCleanPerPair": 84,
+    "tick3": {
+      "assignments": 5040,
+      "passing": 4775,
+      "reachable": 17555,
+      "entries": 3640,
+      "exits": 3640,
+      "touchingCycles": 1625,
+      "alwaysCycles": 5,
+      "fixedPairCycles": 5,
+      "maxWait": 11,
+      "witness": {
+        "start": [
+          484,
+          340
+        ],
+        "hit": [
+          343,
+          484
+        ],
+        "period": 12,
+        "pair": 4
+      },
+      "asymmetricAssignments": 0
+    },
+    "by8": {
+      "assignments": 18360,
+      "passing": 17755,
+      "reachable": 20755,
+      "entries": 2460,
+      "exits": 2460,
+      "touchingCycles": 2025,
+      "alwaysCycles": 765,
+      "fixedPairCycles": 765,
+      "maxWait": 2,
+      "witness": {
+        "start": [
+          1,
+          55
+        ],
+        "hit": [
+          55,
+          1
+        ],
+        "period": 3,
+        "pair": 7
+      },
+      "asymmetricAssignments": 0
+    },
+    "pulse": {
+      "assignments": 540,
+      "passing": 540,
+      "reachable": 2370,
+      "entries": 360,
+      "exits": 360,
+      "touchingCycles": 240,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": 9,
+      "witness": {
+        "start": [
+          1,
+          62
+        ],
+        "hit": [
+          62,
+          1
+        ],
+        "period": 10,
+        "pair": 7
+      },
+      "asymmetricAssignments": 0
+    },
+    "unbounded": {
+      "assignments": 20340,
+      "passing": 19735,
+      "reachable": 20755,
+      "entries": 660,
+      "exits": 660,
+      "touchingCycles": 2025,
+      "alwaysCycles": 1665,
+      "fixedPairCycles": 1665,
+      "maxWait": 2,
+      "witness": {
+        "start": [
+          1,
+          55
+        ],
+        "hit": [
+          55,
+          1
+        ],
+        "period": 3,
+        "pair": 7
+      },
+      "asymmetricAssignments": 0
+    }
+  },
+  {
+    "law": "any",
+    "states": 1048576,
+    "cycles": 16786,
+    "cleanPerPair": 96,
+    "asymmetricCleanPerPair": 72,
+    "tick3": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "by8": {
+      "assignments": 180,
+      "passing": 180,
+      "reachable": 840,
+      "entries": 180,
+      "exits": 180,
+      "touchingCycles": 120,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": 6,
+      "witness": {
+        "start": [
+          24,
+          7
+        ],
+        "hit": [
+          11,
+          20
+        ],
+        "period": 14,
+        "pair": 4
+      },
+      "asymmetricAssignments": 0
+    },
+    "pulse": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "unbounded": {
+      "assignments": 180,
+      "passing": 180,
+      "reachable": 840,
+      "entries": 180,
+      "exits": 180,
+      "touchingCycles": 120,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": 6,
+      "witness": {
+        "start": [
+          24,
+          7
+        ],
+        "hit": [
+          11,
+          20
+        ],
+        "period": 14,
+        "pair": 4
+      },
+      "asymmetricAssignments": 0
+    }
+  },
+  {
+    "law": "even",
+    "states": 1048576,
+    "cycles": 16078,
+    "cleanPerPair": 0,
+    "asymmetricCleanPerPair": 0,
+    "tick3": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "by8": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "pulse": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "unbounded": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    }
+  },
+  {
+    "law": "idle",
+    "states": 1048576,
+    "cycles": 524800,
+    "cleanPerPair": 49152,
+    "asymmetricCleanPerPair": 48384,
+    "tick3": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "by8": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "pulse": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    },
+    "unbounded": {
+      "assignments": 0,
+      "passing": 0,
+      "reachable": 0,
+      "entries": 0,
+      "exits": 0,
+      "touchingCycles": 0,
+      "alwaysCycles": 0,
+      "fixedPairCycles": 0,
+      "maxWait": null,
+      "witness": null,
+      "asymmetricAssignments": 0
+    }
+  }
+]

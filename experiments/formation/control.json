@@ -1,0 +1,27 @@
+[
+  {
+    "law": "odd",
+    "passes": 34560,
+    "asymmetric": 33984
+  },
+  {
+    "law": "one",
+    "passes": 33552,
+    "asymmetric": 33048
+  },
+  {
+    "law": "any",
+    "passes": 27252,
+    "asymmetric": 27072
+  },
+  {
+    "law": "even",
+    "passes": 33408,
+    "asymmetric": 32832
+  },
+  {
+    "law": "idle",
+    "passes": 0,
+    "asymmetric": 0
+  }
+]
