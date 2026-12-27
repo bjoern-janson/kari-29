@@ -8,6 +8,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 02 · What can a history reveal?](experiments/visibility/README.md)** Two histories can look identical forever to an observer who loses site identities between frames. A single added link can expose the difference.
 
+**[Experiment 03 · An embedded detector](experiments/observer/README.md)** Two extra sites can expose a hidden difference without changing the original link history.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
