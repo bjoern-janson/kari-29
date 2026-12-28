@@ -1,0 +1,34 @@
+{
+  "mixed": {
+    "defendTogather": {
+      "direct": 1,
+      "flipOnly": 1,
+      "adapted": 176,
+      "fromNative": 161,
+      "native": 169
+    },
+    "gatherTodefend": {
+      "direct": 2,
+      "flipOnly": 1,
+      "adapted": 154,
+      "fromNative": 150,
+      "native": 160
+    }
+  },
+  "drift": {
+    "defendTogather": {
+      "direct": 12,
+      "flipOnly": 0,
+      "adapted": 12,
+      "fromNative": 12,
+      "native": 18
+    },
+    "gatherTodefend": {
+      "direct": 12,
+      "flipOnly": 18,
+      "adapted": 0,
+      "fromNative": 0,
+      "native": 6
+    }
+  }
+}

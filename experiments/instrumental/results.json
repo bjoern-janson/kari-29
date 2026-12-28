@@ -1,0 +1,1716 @@
+{
+  "roles": [
+    "gather",
+    "explore",
+    "defend",
+    "compete",
+    "cooperate",
+    "reproduce",
+    "conserve",
+    "random"
+  ],
+  "matrix": [
+    [
+      160,
+      372,
+      2,
+      171,
+      142,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      384,
+      2,
+      6,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      375,
+      169,
+      2,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      168,
+      373,
+      1,
+      179,
+      140,
+      1,
+      0,
+      0
+    ],
+    [
+      105,
+      360,
+      1,
+      116,
+      80,
+      1,
+      0,
+      0
+    ],
+    [
+      151,
+      353,
+      1,
+      164,
+      130,
+      1,
+      0,
+      0
+    ],
+    [
+      1,
+      54,
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      4,
+      54,
+      3,
+      4,
+      2,
+      0,
+      0,
+      0
+    ]
+  ],
+  "sources": {
+    "odd": [
+      24,
+      0,
+      0,
+      31,
+      25,
+      30,
+      0,
+      0
+    ],
+    "one": [
+      31,
+      0,
+      0,
+      24,
+      20,
+      25,
+      0,
+      0
+    ],
+    "any": [
+      22,
+      0,
+      0,
+      25,
+      13,
+      28,
+      0,
+      0
+    ],
+    "even": [
+      29,
+      0,
+      0,
+      26,
+      19,
+      31,
+      0,
+      0
+    ],
+    "idle": [
+      1,
+      0,
+      1,
+      2,
+      3,
+      3,
+      1,
+      4
+    ],
+    "coin": [
+      30,
+      0,
+      0,
+      31,
+      21,
+      33,
+      0,
+      0
+    ]
+  },
+  "removal": [
+    {
+      "eligible": 137,
+      "restart": 63,
+      "replace": 72,
+      "both": 44
+    },
+    {
+      "eligible": 0,
+      "restart": 0,
+      "replace": 0,
+      "both": 0
+    },
+    {
+      "eligible": 1,
+      "restart": 0,
+      "replace": 0,
+      "both": 0
+    },
+    {
+      "eligible": 139,
+      "restart": 82,
+      "replace": 82,
+      "both": 82
+    },
+    {
+      "eligible": 101,
+      "restart": 34,
+      "replace": 39,
+      "both": 17
+    },
+    {
+      "eligible": 150,
+      "restart": 76,
+      "replace": 81,
+      "both": 51
+    },
+    {
+      "eligible": 1,
+      "restart": 0,
+      "replace": 0,
+      "both": 0
+    },
+    {
+      "eligible": 4,
+      "restart": 0,
+      "replace": 0,
+      "both": 0
+    }
+  ],
+  "groups": {
+    "changing-scarce/mixed/128": [
+      {
+        "broad": 72,
+        "native": 90,
+        "anyOther": 346,
+        "totalOther": 522,
+        "changedBits": 94078
+      },
+      {
+        "broad": 3,
+        "native": 382,
+        "anyOther": 13,
+        "totalOther": 23,
+        "changedBits": 167369
+      },
+      {
+        "broad": 0,
+        "native": 103,
+        "anyOther": 350,
+        "totalOther": 351,
+        "changedBits": 97518
+      },
+      {
+        "broad": 74,
+        "native": 107,
+        "anyOther": 361,
+        "totalOther": 528,
+        "changedBits": 106155
+      },
+      {
+        "broad": 62,
+        "native": 53,
+        "anyOther": 330,
+        "totalOther": 476,
+        "changedBits": 90310
+      },
+      {
+        "broad": 77,
+        "native": 0,
+        "anyOther": 296,
+        "totalOther": 521,
+        "changedBits": 69977
+      },
+      {
+        "broad": 3,
+        "native": 0,
+        "anyOther": 50,
+        "totalOther": 58,
+        "changedBits": 24393
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 80,
+        "totalOther": 83,
+        "changedBits": 30280
+      }
+    ],
+    "changing-scarce/mixed/256": [
+      {
+        "broad": 137,
+        "native": 160,
+        "anyOther": 373,
+        "totalOther": 689,
+        "changedBits": 115898
+      },
+      {
+        "broad": 0,
+        "native": 384,
+        "anyOther": 8,
+        "totalOther": 10,
+        "changedBits": 196610
+      },
+      {
+        "broad": 1,
+        "native": 169,
+        "anyOther": 375,
+        "totalOther": 378,
+        "changedBits": 122544
+      },
+      {
+        "broad": 139,
+        "native": 179,
+        "anyOther": 375,
+        "totalOther": 683,
+        "changedBits": 130646
+      },
+      {
+        "broad": 101,
+        "native": 80,
+        "anyOther": 360,
+        "totalOther": 583,
+        "changedBits": 103596
+      },
+      {
+        "broad": 150,
+        "native": 1,
+        "anyOther": 355,
+        "totalOther": 799,
+        "changedBits": 92703
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 54,
+        "totalOther": 57,
+        "changedBits": 26387
+      },
+      {
+        "broad": 4,
+        "native": 0,
+        "anyOther": 55,
+        "totalOther": 67,
+        "changedBits": 26989
+      }
+    ],
+    "changing-scarce/restart/256": [
+      {
+        "broad": 137,
+        "native": 162,
+        "anyOther": 379,
+        "totalOther": 700,
+        "changedBits": 122970
+      },
+      {
+        "broad": 1,
+        "native": 384,
+        "anyOther": 5,
+        "totalOther": 9,
+        "changedBits": 200970
+      },
+      {
+        "broad": 1,
+        "native": 167,
+        "anyOther": 371,
+        "totalOther": 374,
+        "changedBits": 121949
+      },
+      {
+        "broad": 162,
+        "native": 203,
+        "anyOther": 383,
+        "totalOther": 739,
+        "changedBits": 120257
+      },
+      {
+        "broad": 96,
+        "native": 79,
+        "anyOther": 362,
+        "totalOther": 571,
+        "changedBits": 102471
+      },
+      {
+        "broad": 149,
+        "native": 5,
+        "anyOther": 361,
+        "totalOther": 799,
+        "changedBits": 92471
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 49,
+        "totalOther": 53,
+        "changedBits": 24635
+      },
+      {
+        "broad": 2,
+        "native": 0,
+        "anyOther": 57,
+        "totalOther": 64,
+        "changedBits": 28390
+      }
+    ],
+    "changing-scarce/replace/256": [
+      {
+        "broad": 133,
+        "native": 162,
+        "anyOther": 380,
+        "totalOther": 696,
+        "changedBits": 126422
+      },
+      {
+        "broad": 1,
+        "native": 384,
+        "anyOther": 5,
+        "totalOther": 9,
+        "changedBits": 200970
+      },
+      {
+        "broad": 1,
+        "native": 167,
+        "anyOther": 371,
+        "totalOther": 374,
+        "changedBits": 121949
+      },
+      {
+        "broad": 162,
+        "native": 203,
+        "anyOther": 383,
+        "totalOther": 739,
+        "changedBits": 120257
+      },
+      {
+        "broad": 99,
+        "native": 82,
+        "anyOther": 376,
+        "totalOther": 588,
+        "changedBits": 104523
+      },
+      {
+        "broad": 147,
+        "native": 2,
+        "anyOther": 359,
+        "totalOther": 791,
+        "changedBits": 92316
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 49,
+        "totalOther": 53,
+        "changedBits": 24635
+      },
+      {
+        "broad": 2,
+        "native": 0,
+        "anyOther": 57,
+        "totalOther": 64,
+        "changedBits": 28390
+      }
+    ],
+    "changing-scarce/solo/128": [
+      {
+        "broad": 86,
+        "native": 106,
+        "anyOther": 348,
+        "totalOther": 566,
+        "changedBits": 95957
+      },
+      {
+        "broad": 3,
+        "native": 382,
+        "anyOther": 13,
+        "totalOther": 23,
+        "changedBits": 167369
+      },
+      {
+        "broad": 0,
+        "native": 103,
+        "anyOther": 350,
+        "totalOther": 351,
+        "changedBits": 97518
+      },
+      {
+        "broad": 74,
+        "native": 107,
+        "anyOther": 361,
+        "totalOther": 528,
+        "changedBits": 106155
+      },
+      {
+        "broad": 113,
+        "native": 87,
+        "anyOther": 342,
+        "totalOther": 592,
+        "changedBits": 99580
+      },
+      {
+        "broad": 89,
+        "native": 0,
+        "anyOther": 317,
+        "totalOther": 581,
+        "changedBits": 76519
+      },
+      {
+        "broad": 3,
+        "native": 0,
+        "anyOther": 50,
+        "totalOther": 58,
+        "changedBits": 24393
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 80,
+        "totalOther": 83,
+        "changedBits": 30280
+      }
+    ],
+    "changing-scarce/solo/256": [
+      {
+        "broad": 162,
+        "native": 186,
+        "anyOther": 380,
+        "totalOther": 751,
+        "changedBits": 121623
+      },
+      {
+        "broad": 0,
+        "native": 384,
+        "anyOther": 8,
+        "totalOther": 10,
+        "changedBits": 196610
+      },
+      {
+        "broad": 1,
+        "native": 169,
+        "anyOther": 375,
+        "totalOther": 378,
+        "changedBits": 122544
+      },
+      {
+        "broad": 139,
+        "native": 179,
+        "anyOther": 375,
+        "totalOther": 683,
+        "changedBits": 130646
+      },
+      {
+        "broad": 179,
+        "native": 157,
+        "anyOther": 375,
+        "totalOther": 758,
+        "changedBits": 119354
+      },
+      {
+        "broad": 172,
+        "native": 4,
+        "anyOther": 373,
+        "totalOther": 889,
+        "changedBits": 104003
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 54,
+        "totalOther": 57,
+        "changedBits": 26387
+      },
+      {
+        "broad": 4,
+        "native": 0,
+        "anyOther": 55,
+        "totalOther": 67,
+        "changedBits": 26989
+      }
+    ],
+    "changing-scarce/drift/128": [
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 193716
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 6,
+        "totalOther": 18,
+        "changedBits": 214026
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 354,
+        "changedBits": 215430
+      },
+      {
+        "broad": 6,
+        "native": 12,
+        "anyOther": 360,
+        "totalOther": 378,
+        "changedBits": 219066
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 204216
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 360,
+        "totalOther": 360,
+        "changedBits": 200964
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 384,
+        "changedBits": 202866
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 378,
+        "totalOther": 378,
+        "changedBits": 199284
+      }
+    ],
+    "changing-scarce/drift/256": [
+      {
+        "broad": 6,
+        "native": 6,
+        "anyOther": 366,
+        "totalOther": 390,
+        "changedBits": 232560
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 30,
+        "totalOther": 48,
+        "changedBits": 206526
+      },
+      {
+        "broad": 12,
+        "native": 18,
+        "anyOther": 348,
+        "totalOther": 378,
+        "changedBits": 222276
+      },
+      {
+        "broad": 24,
+        "native": 30,
+        "anyOther": 348,
+        "totalOther": 396,
+        "changedBits": 227886
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 372,
+        "changedBits": 227100
+      },
+      {
+        "broad": 6,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 390,
+        "changedBits": 242214
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 414,
+        "changedBits": 211842
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 408,
+        "changedBits": 214020
+      }
+    ],
+    "changing-abundant/mixed/128": [
+      {
+        "broad": 86,
+        "native": 106,
+        "anyOther": 348,
+        "totalOther": 566,
+        "changedBits": 95957
+      },
+      {
+        "broad": 3,
+        "native": 382,
+        "anyOther": 13,
+        "totalOther": 23,
+        "changedBits": 167369
+      },
+      {
+        "broad": 0,
+        "native": 103,
+        "anyOther": 350,
+        "totalOther": 351,
+        "changedBits": 97518
+      },
+      {
+        "broad": 74,
+        "native": 107,
+        "anyOther": 361,
+        "totalOther": 528,
+        "changedBits": 106155
+      },
+      {
+        "broad": 113,
+        "native": 87,
+        "anyOther": 342,
+        "totalOther": 592,
+        "changedBits": 99580
+      },
+      {
+        "broad": 89,
+        "native": 0,
+        "anyOther": 317,
+        "totalOther": 581,
+        "changedBits": 76519
+      },
+      {
+        "broad": 3,
+        "native": 0,
+        "anyOther": 50,
+        "totalOther": 58,
+        "changedBits": 24393
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 80,
+        "totalOther": 83,
+        "changedBits": 30280
+      }
+    ],
+    "changing-abundant/mixed/256": [
+      {
+        "broad": 162,
+        "native": 186,
+        "anyOther": 380,
+        "totalOther": 751,
+        "changedBits": 121623
+      },
+      {
+        "broad": 0,
+        "native": 384,
+        "anyOther": 8,
+        "totalOther": 10,
+        "changedBits": 196610
+      },
+      {
+        "broad": 1,
+        "native": 169,
+        "anyOther": 375,
+        "totalOther": 378,
+        "changedBits": 122544
+      },
+      {
+        "broad": 139,
+        "native": 179,
+        "anyOther": 375,
+        "totalOther": 683,
+        "changedBits": 130646
+      },
+      {
+        "broad": 179,
+        "native": 157,
+        "anyOther": 375,
+        "totalOther": 758,
+        "changedBits": 119354
+      },
+      {
+        "broad": 172,
+        "native": 4,
+        "anyOther": 373,
+        "totalOther": 889,
+        "changedBits": 104003
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 54,
+        "totalOther": 57,
+        "changedBits": 26387
+      },
+      {
+        "broad": 4,
+        "native": 0,
+        "anyOther": 55,
+        "totalOther": 67,
+        "changedBits": 26989
+      }
+    ],
+    "changing-abundant/solo/128": [
+      {
+        "broad": 86,
+        "native": 106,
+        "anyOther": 348,
+        "totalOther": 566,
+        "changedBits": 95957
+      },
+      {
+        "broad": 3,
+        "native": 382,
+        "anyOther": 13,
+        "totalOther": 23,
+        "changedBits": 167369
+      },
+      {
+        "broad": 0,
+        "native": 103,
+        "anyOther": 350,
+        "totalOther": 351,
+        "changedBits": 97518
+      },
+      {
+        "broad": 74,
+        "native": 107,
+        "anyOther": 361,
+        "totalOther": 528,
+        "changedBits": 106155
+      },
+      {
+        "broad": 113,
+        "native": 87,
+        "anyOther": 342,
+        "totalOther": 592,
+        "changedBits": 99580
+      },
+      {
+        "broad": 89,
+        "native": 0,
+        "anyOther": 317,
+        "totalOther": 581,
+        "changedBits": 76519
+      },
+      {
+        "broad": 3,
+        "native": 0,
+        "anyOther": 50,
+        "totalOther": 58,
+        "changedBits": 24393
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 80,
+        "totalOther": 83,
+        "changedBits": 30280
+      }
+    ],
+    "changing-abundant/solo/256": [
+      {
+        "broad": 162,
+        "native": 186,
+        "anyOther": 380,
+        "totalOther": 751,
+        "changedBits": 121623
+      },
+      {
+        "broad": 0,
+        "native": 384,
+        "anyOther": 8,
+        "totalOther": 10,
+        "changedBits": 196610
+      },
+      {
+        "broad": 1,
+        "native": 169,
+        "anyOther": 375,
+        "totalOther": 378,
+        "changedBits": 122544
+      },
+      {
+        "broad": 139,
+        "native": 179,
+        "anyOther": 375,
+        "totalOther": 683,
+        "changedBits": 130646
+      },
+      {
+        "broad": 179,
+        "native": 157,
+        "anyOther": 375,
+        "totalOther": 758,
+        "changedBits": 119354
+      },
+      {
+        "broad": 172,
+        "native": 4,
+        "anyOther": 373,
+        "totalOther": 889,
+        "changedBits": 104003
+      },
+      {
+        "broad": 1,
+        "native": 0,
+        "anyOther": 54,
+        "totalOther": 57,
+        "changedBits": 26387
+      },
+      {
+        "broad": 4,
+        "native": 0,
+        "anyOther": 55,
+        "totalOther": 67,
+        "changedBits": 26989
+      }
+    ],
+    "changing-abundant/drift/128": [
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 193716
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 6,
+        "totalOther": 18,
+        "changedBits": 214026
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 354,
+        "changedBits": 215430
+      },
+      {
+        "broad": 6,
+        "native": 12,
+        "anyOther": 360,
+        "totalOther": 378,
+        "changedBits": 219066
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 204216
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 360,
+        "totalOther": 360,
+        "changedBits": 200964
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 384,
+        "changedBits": 202866
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 378,
+        "totalOther": 378,
+        "changedBits": 199284
+      }
+    ],
+    "changing-abundant/drift/256": [
+      {
+        "broad": 6,
+        "native": 6,
+        "anyOther": 366,
+        "totalOther": 390,
+        "changedBits": 232560
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 30,
+        "totalOther": 48,
+        "changedBits": 206526
+      },
+      {
+        "broad": 12,
+        "native": 18,
+        "anyOther": 348,
+        "totalOther": 378,
+        "changedBits": 222276
+      },
+      {
+        "broad": 24,
+        "native": 30,
+        "anyOther": 348,
+        "totalOther": 396,
+        "changedBits": 227886
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 372,
+        "changedBits": 227100
+      },
+      {
+        "broad": 6,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 390,
+        "changedBits": 242214
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 414,
+        "changedBits": 211842
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 408,
+        "changedBits": 214020
+      }
+    ],
+    "static-scarce/mixed/128": [
+      {
+        "broad": 11,
+        "native": 16,
+        "anyOther": 291,
+        "totalOther": 325,
+        "changedBits": 129319
+      },
+      {
+        "broad": 6,
+        "native": 381,
+        "anyOther": 20,
+        "totalOther": 35,
+        "changedBits": 149638
+      },
+      {
+        "broad": 5,
+        "native": 24,
+        "anyOther": 317,
+        "totalOther": 328,
+        "changedBits": 136740
+      },
+      {
+        "broad": 27,
+        "native": 38,
+        "anyOther": 314,
+        "totalOther": 374,
+        "changedBits": 141660
+      },
+      {
+        "broad": 38,
+        "native": 27,
+        "anyOther": 304,
+        "totalOther": 382,
+        "changedBits": 126890
+      },
+      {
+        "broad": 16,
+        "native": 0,
+        "anyOther": 286,
+        "totalOther": 330,
+        "changedBits": 121672
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 316,
+        "totalOther": 356,
+        "changedBits": 123601
+      },
+      {
+        "broad": 11,
+        "native": 0,
+        "anyOther": 329,
+        "totalOther": 370,
+        "changedBits": 141056
+      }
+    ],
+    "static-scarce/mixed/256": [
+      {
+        "broad": 16,
+        "native": 19,
+        "anyOther": 324,
+        "totalOther": 371,
+        "changedBits": 146566
+      },
+      {
+        "broad": 6,
+        "native": 384,
+        "anyOther": 20,
+        "totalOther": 36,
+        "changedBits": 159544
+      },
+      {
+        "broad": 0,
+        "native": 28,
+        "anyOther": 299,
+        "totalOther": 299,
+        "changedBits": 130915
+      },
+      {
+        "broad": 26,
+        "native": 39,
+        "anyOther": 314,
+        "totalOther": 371,
+        "changedBits": 135222
+      },
+      {
+        "broad": 16,
+        "native": 18,
+        "anyOther": 310,
+        "totalOther": 359,
+        "changedBits": 137988
+      },
+      {
+        "broad": 28,
+        "native": 0,
+        "anyOther": 304,
+        "totalOther": 383,
+        "changedBits": 148244
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 310,
+        "totalOther": 368,
+        "changedBits": 139056
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 311,
+        "totalOther": 377,
+        "changedBits": 143942
+      }
+    ],
+    "static-scarce/solo/128": [
+      {
+        "broad": 11,
+        "native": 16,
+        "anyOther": 294,
+        "totalOther": 328,
+        "changedBits": 128065
+      },
+      {
+        "broad": 6,
+        "native": 381,
+        "anyOther": 20,
+        "totalOther": 35,
+        "changedBits": 149638
+      },
+      {
+        "broad": 5,
+        "native": 24,
+        "anyOther": 317,
+        "totalOther": 328,
+        "changedBits": 136740
+      },
+      {
+        "broad": 27,
+        "native": 38,
+        "anyOther": 314,
+        "totalOther": 374,
+        "changedBits": 141660
+      },
+      {
+        "broad": 32,
+        "native": 24,
+        "anyOther": 302,
+        "totalOther": 373,
+        "changedBits": 126340
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 285,
+        "totalOther": 336,
+        "changedBits": 122750
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 316,
+        "totalOther": 356,
+        "changedBits": 123601
+      },
+      {
+        "broad": 11,
+        "native": 0,
+        "anyOther": 329,
+        "totalOther": 370,
+        "changedBits": 141056
+      }
+    ],
+    "static-scarce/solo/256": [
+      {
+        "broad": 13,
+        "native": 16,
+        "anyOther": 325,
+        "totalOther": 365,
+        "changedBits": 147923
+      },
+      {
+        "broad": 6,
+        "native": 384,
+        "anyOther": 20,
+        "totalOther": 36,
+        "changedBits": 159544
+      },
+      {
+        "broad": 0,
+        "native": 28,
+        "anyOther": 299,
+        "totalOther": 299,
+        "changedBits": 130915
+      },
+      {
+        "broad": 26,
+        "native": 39,
+        "anyOther": 314,
+        "totalOther": 371,
+        "changedBits": 135222
+      },
+      {
+        "broad": 17,
+        "native": 16,
+        "anyOther": 314,
+        "totalOther": 359,
+        "changedBits": 140801
+      },
+      {
+        "broad": 29,
+        "native": 0,
+        "anyOther": 306,
+        "totalOther": 393,
+        "changedBits": 150867
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 310,
+        "totalOther": 368,
+        "changedBits": 139056
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 311,
+        "totalOther": 377,
+        "changedBits": 143942
+      }
+    ],
+    "static-scarce/drift/128": [
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 193716
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 6,
+        "totalOther": 18,
+        "changedBits": 214026
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 354,
+        "changedBits": 215430
+      },
+      {
+        "broad": 6,
+        "native": 12,
+        "anyOther": 360,
+        "totalOther": 378,
+        "changedBits": 219066
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 204216
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 360,
+        "totalOther": 360,
+        "changedBits": 200964
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 384,
+        "changedBits": 202866
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 378,
+        "totalOther": 378,
+        "changedBits": 199284
+      }
+    ],
+    "static-scarce/drift/256": [
+      {
+        "broad": 6,
+        "native": 6,
+        "anyOther": 366,
+        "totalOther": 390,
+        "changedBits": 232560
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 30,
+        "totalOther": 48,
+        "changedBits": 206526
+      },
+      {
+        "broad": 12,
+        "native": 18,
+        "anyOther": 348,
+        "totalOther": 378,
+        "changedBits": 222276
+      },
+      {
+        "broad": 24,
+        "native": 30,
+        "anyOther": 348,
+        "totalOther": 396,
+        "changedBits": 227886
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 372,
+        "changedBits": 227100
+      },
+      {
+        "broad": 6,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 390,
+        "changedBits": 242214
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 414,
+        "changedBits": 211842
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 408,
+        "changedBits": 214020
+      }
+    ],
+    "static-abundant/mixed/128": [
+      {
+        "broad": 11,
+        "native": 16,
+        "anyOther": 294,
+        "totalOther": 328,
+        "changedBits": 128065
+      },
+      {
+        "broad": 6,
+        "native": 381,
+        "anyOther": 20,
+        "totalOther": 35,
+        "changedBits": 149638
+      },
+      {
+        "broad": 5,
+        "native": 24,
+        "anyOther": 317,
+        "totalOther": 328,
+        "changedBits": 136740
+      },
+      {
+        "broad": 27,
+        "native": 38,
+        "anyOther": 314,
+        "totalOther": 374,
+        "changedBits": 141660
+      },
+      {
+        "broad": 32,
+        "native": 24,
+        "anyOther": 302,
+        "totalOther": 373,
+        "changedBits": 126340
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 285,
+        "totalOther": 336,
+        "changedBits": 122750
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 316,
+        "totalOther": 356,
+        "changedBits": 123601
+      },
+      {
+        "broad": 11,
+        "native": 0,
+        "anyOther": 329,
+        "totalOther": 370,
+        "changedBits": 141056
+      }
+    ],
+    "static-abundant/mixed/256": [
+      {
+        "broad": 13,
+        "native": 16,
+        "anyOther": 325,
+        "totalOther": 365,
+        "changedBits": 147923
+      },
+      {
+        "broad": 6,
+        "native": 384,
+        "anyOther": 20,
+        "totalOther": 36,
+        "changedBits": 159544
+      },
+      {
+        "broad": 0,
+        "native": 28,
+        "anyOther": 299,
+        "totalOther": 299,
+        "changedBits": 130915
+      },
+      {
+        "broad": 26,
+        "native": 39,
+        "anyOther": 314,
+        "totalOther": 371,
+        "changedBits": 135222
+      },
+      {
+        "broad": 17,
+        "native": 16,
+        "anyOther": 314,
+        "totalOther": 359,
+        "changedBits": 140801
+      },
+      {
+        "broad": 29,
+        "native": 0,
+        "anyOther": 306,
+        "totalOther": 393,
+        "changedBits": 150867
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 310,
+        "totalOther": 368,
+        "changedBits": 139056
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 311,
+        "totalOther": 377,
+        "changedBits": 143942
+      }
+    ],
+    "static-abundant/solo/128": [
+      {
+        "broad": 11,
+        "native": 16,
+        "anyOther": 294,
+        "totalOther": 328,
+        "changedBits": 128065
+      },
+      {
+        "broad": 6,
+        "native": 381,
+        "anyOther": 20,
+        "totalOther": 35,
+        "changedBits": 149638
+      },
+      {
+        "broad": 5,
+        "native": 24,
+        "anyOther": 317,
+        "totalOther": 328,
+        "changedBits": 136740
+      },
+      {
+        "broad": 27,
+        "native": 38,
+        "anyOther": 314,
+        "totalOther": 374,
+        "changedBits": 141660
+      },
+      {
+        "broad": 32,
+        "native": 24,
+        "anyOther": 302,
+        "totalOther": 373,
+        "changedBits": 126340
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 285,
+        "totalOther": 336,
+        "changedBits": 122750
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 316,
+        "totalOther": 356,
+        "changedBits": 123601
+      },
+      {
+        "broad": 11,
+        "native": 0,
+        "anyOther": 329,
+        "totalOther": 370,
+        "changedBits": 141056
+      }
+    ],
+    "static-abundant/solo/256": [
+      {
+        "broad": 13,
+        "native": 16,
+        "anyOther": 325,
+        "totalOther": 365,
+        "changedBits": 147923
+      },
+      {
+        "broad": 6,
+        "native": 384,
+        "anyOther": 20,
+        "totalOther": 36,
+        "changedBits": 159544
+      },
+      {
+        "broad": 0,
+        "native": 28,
+        "anyOther": 299,
+        "totalOther": 299,
+        "changedBits": 130915
+      },
+      {
+        "broad": 26,
+        "native": 39,
+        "anyOther": 314,
+        "totalOther": 371,
+        "changedBits": 135222
+      },
+      {
+        "broad": 17,
+        "native": 16,
+        "anyOther": 314,
+        "totalOther": 359,
+        "changedBits": 140801
+      },
+      {
+        "broad": 29,
+        "native": 0,
+        "anyOther": 306,
+        "totalOther": 393,
+        "changedBits": 150867
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 310,
+        "totalOther": 368,
+        "changedBits": 139056
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 311,
+        "totalOther": 377,
+        "changedBits": 143942
+      }
+    ],
+    "static-abundant/drift/128": [
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 193716
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 6,
+        "totalOther": 18,
+        "changedBits": 214026
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 354,
+        "changedBits": 215430
+      },
+      {
+        "broad": 6,
+        "native": 12,
+        "anyOther": 360,
+        "totalOther": 378,
+        "changedBits": 219066
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 342,
+        "totalOther": 348,
+        "changedBits": 204216
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 360,
+        "totalOther": 360,
+        "changedBits": 200964
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 384,
+        "changedBits": 202866
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 378,
+        "totalOther": 378,
+        "changedBits": 199284
+      }
+    ],
+    "static-abundant/drift/256": [
+      {
+        "broad": 6,
+        "native": 6,
+        "anyOther": 366,
+        "totalOther": 390,
+        "changedBits": 232560
+      },
+      {
+        "broad": 6,
+        "native": 366,
+        "anyOther": 30,
+        "totalOther": 48,
+        "changedBits": 206526
+      },
+      {
+        "broad": 12,
+        "native": 18,
+        "anyOther": 348,
+        "totalOther": 378,
+        "changedBits": 222276
+      },
+      {
+        "broad": 24,
+        "native": 30,
+        "anyOther": 348,
+        "totalOther": 396,
+        "changedBits": 227886
+      },
+      {
+        "broad": 0,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 372,
+        "changedBits": 227100
+      },
+      {
+        "broad": 6,
+        "native": 0,
+        "anyOther": 372,
+        "totalOther": 390,
+        "changedBits": 242214
+      },
+      {
+        "broad": 12,
+        "native": 0,
+        "anyOther": 366,
+        "totalOther": 414,
+        "changedBits": 211842
+      },
+      {
+        "broad": 18,
+        "native": 0,
+        "anyOther": 354,
+        "totalOther": 408,
+        "changedBits": 214020
+      }
+    ]
+  }
+}

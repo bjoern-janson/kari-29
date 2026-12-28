@@ -16,6 +16,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 06 · Can learning itself evolve?](experiments/learning/README.md)** Freeze evolved genomes and test whether they can learn unfamiliar answers after one example each.
 
+**[Experiment 07 · Do different goals lead to the same skill?](experiments/instrumental/README.md)** Test eight objectives, remove successful agents and check whether opposing strategies can reuse the same memory.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
