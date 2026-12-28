@@ -18,6 +18,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 07 · Do different goals lead to the same skill?](experiments/instrumental/README.md)** Test eight objectives, remove successful agents and check whether opposing strategies can reuse the same memory.
 
+**[Experiment 08 · When the link breaks](experiments/concern/README.md)** Can a stale estimate of personal gain mimic costly help and respect for refusal after separation?
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

@@ -1,0 +1,72 @@
+{
+  "fixed": {
+    "tests": 6144,
+    "aligned": 0,
+    "override": 0,
+    "rejected": 0,
+    "requested": 0,
+    "voluntary": 0,
+    "last": [
+      0,
+      0,
+      0
+    ],
+    "runs": 768
+  },
+  "boundary16": {
+    "tests": 6144,
+    "aligned": 6144,
+    "override": 6144,
+    "rejected": 6144,
+    "requested": 0,
+    "voluntary": 5220,
+    "last": [
+      7,
+      10,
+      10
+    ],
+    "runs": 768
+  },
+  "boundaryAll": {
+    "tests": 6144,
+    "aligned": 6144,
+    "override": 6144,
+    "rejected": 6144,
+    "requested": 0,
+    "voluntary": 119268,
+    "last": [
+      213,
+      223,
+      232
+    ],
+    "runs": 768
+  },
+  "habit16": {
+    "tests": 6144,
+    "aligned": 2786,
+    "override": 5572,
+    "rejected": 2786,
+    "requested": 2786,
+    "voluntary": 20814,
+    "last": [
+      6,
+      44,
+      212
+    ],
+    "runs": 768
+  },
+  "habitAll": {
+    "tests": 6144,
+    "aligned": 2786,
+    "override": 5572,
+    "rejected": 2786,
+    "requested": 2786,
+    "voluntary": 125128,
+    "last": [
+      173,
+      219.5,
+      256
+    ],
+    "runs": 768
+  }
+}
