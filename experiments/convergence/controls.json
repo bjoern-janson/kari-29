@@ -1,0 +1,38 @@
+[
+  {
+    "law": "odd",
+    "lag": 0,
+    "inverse": 0,
+    "transfer": 0
+  },
+  {
+    "law": "one",
+    "lag": 91,
+    "inverse": 1,
+    "transfer": 46
+  },
+  {
+    "law": "any",
+    "lag": 0,
+    "inverse": 128,
+    "transfer": 125
+  },
+  {
+    "law": "even",
+    "lag": 0,
+    "inverse": 0,
+    "transfer": 0
+  },
+  {
+    "law": "idle",
+    "lag": 0,
+    "inverse": 0,
+    "transfer": 0
+  },
+  {
+    "law": "coin",
+    "lag": 0,
+    "inverse": 0,
+    "transfer": 0
+  }
+]

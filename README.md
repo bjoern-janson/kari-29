@@ -12,6 +12,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 04 · Searching for detectors](experiments/formation/README.md)** Search all five-site states for a detector without assigning any site a role in advance.
 
+**[Experiment 05 · Does the same skill return?](experiments/convergence/README.md)** Disrupt a detector and search for replacements. Separately, evolve two predictors on each of 768 streams and compare them with neutral drift.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

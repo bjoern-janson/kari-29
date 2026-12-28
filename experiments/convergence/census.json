@@ -1,0 +1,238 @@
+[
+  {
+    "law": "odd",
+    "sources": 21330,
+    "free": 1026916,
+    "gains": 305,
+    "cross": {
+      "trials": 255960,
+      "absent": 251520,
+      "returns": 180,
+      "same": 0,
+      "shared": 120,
+      "disjoint": 60,
+      "disjointOutside": 60,
+      "witness": {
+        "start": {
+          "format": "ug/1",
+          "law": "odd",
+          "n": 5,
+          "tick": 0,
+          "state": [
+            28,
+            1008
+          ],
+          "branch": [
+            24,
+            1008
+          ]
+        },
+        "sites": [
+          3,
+          4
+        ],
+        "tick": 1,
+        "hit": [
+          1008,
+          24
+        ],
+        "replacement": [
+          1,
+          2
+        ]
+      }
+    },
+    "internal": {
+      "trials": 42660,
+      "absent": 330,
+      "returns": 330,
+      "same": 330,
+      "shared": 60,
+      "disjoint": 30,
+      "disjointOutside": 30,
+      "witness": {
+        "start": {
+          "format": "ug/1",
+          "law": "odd",
+          "n": 5,
+          "tick": 0,
+          "state": [
+            20,
+            167
+          ],
+          "branch": [
+            20,
+            183
+          ]
+        },
+        "sites": [
+          1,
+          2
+        ],
+        "tick": 1,
+        "hit": [
+          183,
+          20
+        ],
+        "replacement": [
+          0,
+          3
+        ]
+      }
+    },
+    "classes": [
+      {
+        "key": 31121757168,
+        "count": 60,
+        "allPreexisting": true
+      }
+    ]
+  },
+  {
+    "law": "one",
+    "sources": 19440,
+    "free": 1028841,
+    "gains": 1020,
+    "cross": {
+      "trials": 233280,
+      "absent": 229440,
+      "returns": 360,
+      "same": 0,
+      "shared": 240,
+      "disjoint": 120,
+      "disjointOutside": 120,
+      "witness": {
+        "start": {
+          "format": "ug/1",
+          "law": "one",
+          "n": 5,
+          "tick": 0,
+          "state": [
+            28,
+            1008
+          ],
+          "branch": [
+            24,
+            1008
+          ]
+        },
+        "sites": [
+          3,
+          4
+        ],
+        "tick": 1,
+        "hit": [
+          1008,
+          24
+        ],
+        "replacement": [
+          1,
+          2
+        ]
+      }
+    },
+    "internal": {
+      "trials": 38880,
+      "absent": 3390,
+      "returns": 1350,
+      "same": 1350,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "classes": [
+      {
+        "key": 31121757168,
+        "count": 60,
+        "allPreexisting": true
+      },
+      {
+        "key": 59191385217,
+        "count": 60,
+        "allPreexisting": true
+      }
+    ]
+  },
+  {
+    "law": "any",
+    "sources": 180,
+    "free": 1048396,
+    "gains": 660,
+    "cross": {
+      "trials": 2160,
+      "absent": 2160,
+      "returns": 120,
+      "same": 0,
+      "shared": 120,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "internal": {
+      "trials": 360,
+      "absent": 360,
+      "returns": 60,
+      "same": 60,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "classes": []
+  },
+  {
+    "law": "even",
+    "sources": 0,
+    "free": 1048576,
+    "gains": 0,
+    "cross": {
+      "trials": 0,
+      "absent": 0,
+      "returns": 0,
+      "same": 0,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "internal": {
+      "trials": 0,
+      "absent": 0,
+      "returns": 0,
+      "same": 0,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "classes": []
+  },
+  {
+    "law": "idle",
+    "sources": 0,
+    "free": 1048576,
+    "gains": 0,
+    "cross": {
+      "trials": 0,
+      "absent": 0,
+      "returns": 0,
+      "same": 0,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "internal": {
+      "trials": 0,
+      "absent": 0,
+      "returns": 0,
+      "same": 0,
+      "shared": 0,
+      "disjoint": 0,
+      "disjointOutside": 0,
+      "witness": null
+    },
+    "classes": []
+  }
+]
