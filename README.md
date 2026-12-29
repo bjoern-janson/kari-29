@@ -26,6 +26,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 11 · Where should the simulator spend precision?](experiments/fidelity/README.md)** Compare influence, approximation error and the cost of choosing across every four-site snapshot.
 
+**[Experiment 12 · Can a build learn which census to emit?](experiments/compiler/README.md)** Let C++20 discover legal swaps, time verified implementations and reuse a winning plan.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

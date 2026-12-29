@@ -1,0 +1,43 @@
+{
+  "law": "one",
+  "cap": 200000,
+  "environment": [
+    "model name\t: AMD EPYC 9V74 80-Core Processor",
+    "x86_64",
+    "g++ (Debian 14.2.0-19) 14.2.0"
+  ],
+  "cache_hit": true,
+  "allowed": 1023,
+  "selected": 15,
+  "trials": [
+    {
+      "mask": 15,
+      "blocks": [
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "index_bytes": 34154,
+      "median_ns": 325120,
+      "samples_ns": [
+        726716,
+        1675396,
+        328204,
+        364529,
+        237678,
+        204779,
+        325120,
+        186151,
+        231489,
+        182044,
+        2626310
+      ],
+      "build_and_test_s": 2.192
+    }
+  ],
+  "seconds": 2.1978
+}
