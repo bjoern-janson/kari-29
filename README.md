@@ -50,6 +50,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 23 · What does the single seed rule out?](experiments/seed/README.md)** Change the right half at 524,288 possible starts and bound how many left neighborhoods can support alternation.
 
+**[Experiment 24 · Can an alternating tail fit a finite left edge?](experiments/edge/README.md)** Bound consecutive center flips for every row with at most 120 cells of left support.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

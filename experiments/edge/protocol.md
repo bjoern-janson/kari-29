@@ -1,0 +1,3 @@
+# Experiment 24 · Can an alternating tail fit a finite left edge?
+
+At the proposed onset allow an arbitrary right half. Take every left word of a bounded length M with all sites farther left white, both center phases. Generate necessary left-neighbor histories using overlapping 25-step constraints from Experiment 23. Invert each history to its unique initial left word. Count survivors as the required run grows beyond M, and test the extra restriction that the far edge must match the single seed at age M. Seek an argument uniform in M. Treat survival as inconclusive. Verify with a second implementation on smaller cases.
