@@ -68,6 +68,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 32 · Can a score below −6 recover?](experiments/recovery/README.md)** Find a recovery in the strip graph and reduce genuine early recovery to a finite delay of at least 2,146 ticks.
 
+**[Experiment 33 · How far can a disturbance travel through the tile?](experiments/delay/README.md)** Verify an 854-tick delay and a sharp 44-tick minimum increment for long delays that survive another tile.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

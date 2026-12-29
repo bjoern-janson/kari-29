@@ -1,0 +1,14 @@
+tick reachable first_fail minimum_extra
+0 32768 16384 18
+2 7222 5194 12
+6 1924 1488 12
+10 549 350 12
+14 262 79 32
+18 244 79 32
+22 230 74 32
+26 220 74 32
+30 202 56 44
+Exact strip recurrence at 28 and 32. Fastest relaxed crossing repeats on 11 states.
+All nine increment bounds attained, including the recurring class.
+Padding counts 0 through 16, censored at 4096 [2, 14, 62, 126, 206, 286, 366, 446, 498, 550, 602, 654, 706, 758, 810, 854, 4096]
+Full lookup replay passed through 872 flips for the 854-tick delay.
