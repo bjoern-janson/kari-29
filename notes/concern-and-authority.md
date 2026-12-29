@@ -2,6 +2,8 @@
 
 29 December 2026 · Liquid Wood Labs · Working synthesis
 
+[Critical review and formal audit](review/README.md) · [Annotated sources](review/sources.md)
+
 [Read the edited dialogue](atheist-tuesday.md) · [Read Experiment 08](../experiments/concern/README.md)
 
 **Can an intelligence expand the scope of what it cares about without expanding the scope of what it believes itself entitled to control?**

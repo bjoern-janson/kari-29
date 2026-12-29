@@ -1,0 +1,73 @@
+id	query	retained
+a1	Batson 1981 is empathic emotion a source of altruistic motivation easy escape shock helping original study	S01
+a2	Cialdini Reinterpreting empathy altruism oneness self other overlap 1997 pubmed	S03
+a3	Batson 1997 self other merging empathy helping not one pubmed	S04
+a4	Roberts Cooperation through interdependence 2005 stake altruism	S05
+a5	Warneken Tomasello extrinsic rewards undermine altruistic tendencies 20 month old infants pubmed	S07
+a6	site:pubmed.ncbi.nlm.nih.gov helping paternalism children instrumental helping goal versus requested tool paternalistic helping	S09 S10
+a7	site:pubmed.ncbi.nlm.nih.gov autonomy oriented dependency oriented help recipient consequences Nadler	S11
+a8	site:pubmed.ncbi.nlm.nih.gov toddler helping replication cost altruism socialization helping critical Dahl	S08
+b1	site:arxiv.org Partial identifiability reward functions Skalse invariances policy	S16
+b2	site:arxiv.org Armstrong Mindermann Occam razor preferences irrational agents no free lunch	S17
+b3	site:pubmed.ncbi.nlm.nih.gov model based model free arbitration Daw uncertainty prefrontal dorsolateral striatal 2005	S14
+b4	site:pubmed.ncbi.nlm.nih.gov outcome devaluation contingency degradation habits action Dickinson Balleine instrumental learning	S15
+b5	site:arxiv.org alignment faking large language models greenblatt	S21
+b6	site:arxiv.org self modification utility function preservation Everitt agents	S26
+b7	site:arxiv.org goal misgeneralization correct specifications goals Shah	S19
+b8	site:alignment.anthropic.com Welfare regard multi agent preferences 2026	S23
+b9	site:arxiv.org agents cooperation remove social rewards intrinsic altruism interdependence multi agent reinforcement learning empathy others reward	-
+c1	site:arxiv.org de blanc ontological crises	S27
+c2	site:arxiv.org reward learning ontology translation value extrapolation ontology updates AI alignment ontology shifts	-
+c3	site:academic.oup.com conceptual engineering conceptual ethics Burgess Plunkett meanings	S29
+c4	site:plato.stanford.edu Pascal wager many gods objection	S24
+c5	site:plato.stanford.edu paternalism consent weak strong autonomy	S35
+c6	site:plato.stanford.edu republicanism non domination kindly master arbitrary power	S38
+c7	site:plato.stanford.edu nonidentity problem future persons moral obligations	S33
+c8	site:plato.stanford.edu democratic authority expertise Estlund authority expert boss	-
+c9	site:plato.stanford.edu Frankfurt freedom will volitional necessity responsibility alternatives	S31
+d1	site:proceedings.mlr.press AI alignment influenceable reward functions Carroll	S44
+d2	site:proceedings.mlr.press gradual disempowerment Kulveit	S50
+d3	site:arxiv.org corrigibility shutdown instructability human autonomy corrigible agent	S42
+d4	site:arxiv.org the off switch game Hadfield Menell	S41
+d5	site:arxiv.org maintaining human control ability to correct future options assistance empowerment human autonomy choice AI assistance	S48
+d6	site:arxiv.org corrigibility AI incentives manipulating oversight evaluation tampering causal influence diagrams	S45
+d7	site:arxiv.org multi agent AI welfare consent respect autonomy paternalism AI benchmark agency autonomy	S40
+d8	site:arxiv.org avoid side effects future options relative reachability Krakovna	-
+d9	site:arxiv.org optimal policies tend to seek power Turner	-
+e1	AI alignment "preference" "paternalism" refusal benchmark autonomy assistant disobey autonomy user paternalistic AI published	S39
+e2	"AI" corrigibility world corrigibility human disempowerment "contestability" AI appeal contestable systems human agency institutions	S49
+e3	"AI" "value lock-in" moral change future generations AI alignment lock in philosophical paper Gabriel	-
+e4	site:arxiv.org AI "reward tampering" corrupted reward channel reinforcement learning	-
+e5	site:arxiv.org AI safety "relative reachability" penalizing side effects Krakovna	S47
+e6	site:plato.stanford.edu transformative experience decision theory personal transformation Paul value	-
+e7	site:plato.stanford.edu "altruism" Batson easy escape alternative explanations egoism	S02
+e8	site:plato.stanford.edu political authority theoretical practical authority expert preemption	-
+e9	site:arxiv.org "Taking AI Welfare Seriously" moral status consciousness evidence	S34
+e10	site:arxiv.org moral uncertainty artificial intelligence moral theories preferences incomparable choice	S30
+f1	"functional autonomy" motives Allport 1937 archive acquired motives	S13
+f2	"volitional necessity" Frankfurt autonomy caring book cambridge necessity love	-
+f3	site:plato.stanford.edu moral motivation internalism externalism judgement action	S25
+f4	site:plato.stanford.edu personal identity fission duplication self concern	S32
+f5	"Reciprocity creates a stake" anonymous cancellation partner cooperation stake past partnerships helping	S06
+f6	"Lock-in" increasing returns technologies Arthur competing technologies 1989 path dependence	S46
+f7	site:arxiv.org alignment "corrigibility" assistance games human autonomy corrigibility deference preferences distorted human irrational off switch	-
+f8	site:arxiv.org "ontological" AI alignment concept extrapolation reward ontology change abstractions humans	-
+f9	site:arxiv.org instrumental convergence empathy self other overlap agents self other distinction AI alignment training empathy	S22
+f10	site:arxiv.org agents corrigibility self modification corrigible utility indifference utility preservation button future agents	-
+g1	site:arxiv.org causal models agency reward identifiability infer goals under interventions agents robustly generalise incentives Richens	-
+g2	site:arxiv.org reward learning revealed preferences beliefs reward unidentifiable observational equivalence interventions experimental design preference	S18
+g3	site:plato.stanford.edu social epistemology diversity independence testimony disagreement peer consensus	-
+g4	site:plato.stanford.edu informed consent coercion refusal capacity right to refuse	S36
+g5	site:arxiv.org AI evaluation awareness situational awareness model evaluations behavioral tests detecting being evaluated	S20
+g6	site:arxiv.org moral lock in corrigibility choices autonomy assistance power preferences future disempowerment human empowerment	-
+g7	site:plato.stanford.edu moral status sentience moral agency moral patient	-
+g8	site:arxiv.org self other overlap AI failures limitations empathy misalignment moral patient welfare other agents	-
+h1	Field Theory Change indeterminacy reference mass Newton relativistic mass theory change referential indeterminacy Stanford	S28
+h2	"expert/boss fallacy" Estlund democratic authority expertise rule example	S37
+h3	site:plato.stanford.edu problem evil Mackie free will always choose right possible	-
+h4	site:plato.stanford.edu social institutions collective autonomy self enslavement Mill freedom sell slavery	-
+h5	site:arxiv.org assumption alignment preference changes human autonomy AI systems future ability resist power disempowerment preference preservation	-
+h6	site:arxiv.org cooperative inverse reinforcement learning assistance uncertainty incentives human preferences rational	S43
+h7	site:arxiv.org "corrigibility" "human" corrigibility as singular target preferences operational corrigibility corrigible policies 2026	-
+h8	"Moral expansiveness" scale circle concern moral consideration Crimston pubmed	S12
+h9	site:pubmed.ncbi.nlm.nih.gov autonomy helping unwanted help unsolicited paternalistic help recipient children refusal reactance unwanted	-

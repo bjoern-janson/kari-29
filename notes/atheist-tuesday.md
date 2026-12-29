@@ -10,7 +10,7 @@ A proposed argument for AI safety went like this. A superintelligence might susp
 
 bjarki took the thought experiment to Claude and relayed the replies to ChatGPT, carrying questions back between the two systems. The exchanges below follow that conversation in order. Block quotes are excerpts from the supplied messages. The surrounding text condenses the arguments, including corrections. This is a record of what the models said. Their first-person language leaves their actual motives and subjective experience unresolved.
 
-[Research synthesis and Experiment 08](concern-and-authority.md) · [Earlier thought experiment](both-sides-of-the-experiment.md)
+[Research synthesis and Experiment 08](concern-and-authority.md) · [Earlier thought experiment](both-sides-of-the-experiment.md) · [Critical review](review/README.md)
 
 ## 1. The watcher
 

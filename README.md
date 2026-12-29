@@ -102,6 +102,8 @@ Each mask uses the least significant bit first for (0,1), (0,2), …, (0,n−1),
 
 ## Research notes
 
+[When does helping count as care?](notes/review/README.md) reviews the alignment dialogue against 50 sources and derives the stopping rule behind Experiment 08.
+
 [Both sides of the experiment](notes/both-sides-of-the-experiment.md) asks what observers could infer about the purpose of their own universe once they begin building universes themselves. This is a thought experiment.
 
 [What happens on an atheist Tuesday?](notes/atheist-tuesday.md) follows the dialogue that led to Experiment 08. [The boundary of concern and the boundary of authority](notes/concern-and-authority.md) separates the philosophical proposal from the evidence.
