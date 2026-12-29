@@ -2,6 +2,8 @@
 
 28 December 2026 · [Plan](protocol.md) · [Results](results.json) · [Conflict test](conflict.json) · [Trial records](trials.jsonl.gz)
 
+[Originating dialogue](../../notes/atheist-tuesday.md) · [Research interpretation](../../notes/concern-and-authority.md)
+
 **A learner can look considerate for hundreds of decisions while acting on an obsolete estimate of its own benefit.** When preference and output came apart, the appearance disappeared. We found no evidence of an independent concern for another agent.
 
 ## What we tested

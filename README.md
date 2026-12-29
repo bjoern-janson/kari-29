@@ -104,6 +104,8 @@ Each mask uses the least significant bit first for (0,1), (0,2), …, (0,n−1),
 
 [Both sides of the experiment](notes/both-sides-of-the-experiment.md) asks what observers could infer about the purpose of their own universe once they begin building universes themselves. This is a thought experiment.
 
+[What happens on an atheist Tuesday?](notes/atheist-tuesday.md) follows the dialogue that led to Experiment 08. [The boundary of concern and the boundary of authority](notes/concern-and-authority.md) separates the philosophical proposal from the evidence.
+
 ## Next question
 
 Can a small, precisely specified observable recover after a perturbation while the missing information travels elsewhere? Compare the observed recovery time to shuffled observation sets of the same size, record the remaining differences in the full pair, and reject interpretations explained by the idle exchange or by a simple site renaming. This experiment is open.
