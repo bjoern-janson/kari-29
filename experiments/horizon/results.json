@@ -1,0 +1,233 @@
+[
+  {
+    "width": 1,
+    "candidates": 4,
+    "recurrent": 4,
+    "components": 1,
+    "largest": 4
+  },
+  {
+    "width": 2,
+    "candidates": 8,
+    "recurrent": 8,
+    "components": 1,
+    "largest": 8
+  },
+  {
+    "width": 3,
+    "candidates": 16,
+    "recurrent": 14,
+    "components": 1,
+    "largest": 14
+  },
+  {
+    "width": 4,
+    "candidates": 28,
+    "recurrent": 23,
+    "components": 1,
+    "largest": 23
+  },
+  {
+    "width": 5,
+    "candidates": 46,
+    "recurrent": 42,
+    "components": 1,
+    "largest": 42
+  },
+  {
+    "width": 6,
+    "candidates": 84,
+    "recurrent": 75,
+    "components": 1,
+    "largest": 75
+  },
+  {
+    "width": 7,
+    "candidates": 150,
+    "recurrent": 132,
+    "components": 1,
+    "largest": 132
+  },
+  {
+    "width": 8,
+    "candidates": 264,
+    "recurrent": 228,
+    "components": 1,
+    "largest": 228
+  },
+  {
+    "width": 9,
+    "candidates": 456,
+    "recurrent": 398,
+    "components": 1,
+    "largest": 398
+  },
+  {
+    "width": 10,
+    "candidates": 796,
+    "recurrent": 694,
+    "components": 1,
+    "largest": 694
+  },
+  {
+    "width": 11,
+    "candidates": 1388,
+    "recurrent": 1204,
+    "components": 1,
+    "largest": 1204
+  },
+  {
+    "width": 12,
+    "candidates": 2408,
+    "recurrent": 1678,
+    "components": 2,
+    "largest": 1577
+  },
+  {
+    "width": 13,
+    "candidates": 3356,
+    "recurrent": 2473,
+    "components": 2,
+    "largest": 2452
+  },
+  {
+    "width": 14,
+    "candidates": 4946,
+    "recurrent": 4034,
+    "components": 2,
+    "largest": 4015
+  },
+  {
+    "width": 15,
+    "candidates": 8068,
+    "recurrent": 6155,
+    "components": 3,
+    "largest": 6085
+  },
+  {
+    "width": 16,
+    "candidates": 12310,
+    "recurrent": 6739,
+    "components": 4,
+    "largest": 5130
+  },
+  {
+    "width": 17,
+    "candidates": 13478,
+    "recurrent": 10173,
+    "components": 4,
+    "largest": 7558
+  },
+  {
+    "width": 18,
+    "candidates": 20346,
+    "recurrent": 15525,
+    "components": 3,
+    "largest": 11291
+  },
+  {
+    "width": 19,
+    "candidates": 31050,
+    "recurrent": 23105,
+    "components": 5,
+    "largest": 16438
+  },
+  {
+    "width": 20,
+    "candidates": 46210,
+    "recurrent": 34137,
+    "components": 5,
+    "largest": 23184
+  },
+  {
+    "width": 21,
+    "candidates": 68274,
+    "recurrent": 38030,
+    "components": 6,
+    "largest": 16959
+  },
+  {
+    "width": 22,
+    "candidates": 76060,
+    "recurrent": 58484,
+    "components": 6,
+    "largest": 27421
+  },
+  {
+    "width": 23,
+    "candidates": 116968,
+    "recurrent": 86438,
+    "components": 7,
+    "largest": 44777
+  },
+  {
+    "width": 24,
+    "candidates": 172876,
+    "recurrent": 131489,
+    "components": 6,
+    "largest": 72367
+  },
+  {
+    "width": 25,
+    "candidates": 262978,
+    "recurrent": 203867,
+    "components": 9,
+    "largest": 116369
+  },
+  {
+    "width": 26,
+    "candidates": 407734,
+    "recurrent": 312296,
+    "components": 11,
+    "largest": 184313
+  },
+  {
+    "width": 27,
+    "candidates": 624592,
+    "recurrent": 467269,
+    "components": 14,
+    "largest": 296871
+  },
+  {
+    "width": 28,
+    "candidates": 934538,
+    "recurrent": 716231,
+    "components": 16,
+    "largest": 471712
+  },
+  {
+    "width": 29,
+    "candidates": 1432462,
+    "recurrent": 1087353,
+    "components": 15,
+    "largest": 741871
+  },
+  {
+    "width": 30,
+    "candidates": 2174706,
+    "recurrent": 1694721,
+    "components": 15,
+    "largest": 1175760
+  },
+  {
+    "width": 31,
+    "candidates": 3389442,
+    "recurrent": 2634214,
+    "components": 14,
+    "largest": 1851396
+  },
+  {
+    "width": 32,
+    "candidates": 5268428,
+    "recurrent": 4109649,
+    "components": 16,
+    "largest": 2912665
+  },
+  {
+    "width": 33,
+    "candidates": 8219298,
+    "recurrent": 6345650,
+    "components": 18,
+    "largest": 4526085
+  }
+]

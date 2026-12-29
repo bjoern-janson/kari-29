@@ -46,6 +46,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 21 · Can a periodic center hide a nonperiodic neighbor?](experiments/tails/README.md)** Exclude an infinite family of hypothetical Rule 30 center cycles using a five-cell strip.
 
+**[Experiment 22 · Does a wider strip settle alternation?](experiments/horizon/README.md)** Replay two closed walks that keep alternation ambiguous through 33 cells and check where they break.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
