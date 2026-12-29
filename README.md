@@ -44,6 +44,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 20 · Can we force unbounded memory?](experiments/witnesses/README.md)** Measure exact finite predictor sizes for Rule 30 in both digit orders and test the argument on the square indicator.
 
+**[Experiment 21 · Can a periodic center hide a nonperiodic neighbor?](experiments/tails/README.md)** Exclude an infinite family of hypothetical Rule 30 center cycles using a five-cell strip.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

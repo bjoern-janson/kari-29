@@ -1,0 +1,3 @@
+# Experiment 21 · Can a periodic center hide a nonperiodic neighbor?
+
+Test all primitive binary cycles up to length 10 modulo rotation. Suppose each is the center from an arbitrary time onward. Evolve strips of 1 through 8 cells to the right, with an unconstrained new exterior bit each step. Within recurrent components, test whether the implied left neighbor can have a non-eventually-periodic output. Reject a cycle only when every possible path produces an eventually periodic left neighbor. Verify rejection is monotone in strip width. Compare against a copy of the Experiment 20 stream given an artificial periodic tail. No inference of existence from a surviving strip. Seek a statement valid for arbitrary periods.
