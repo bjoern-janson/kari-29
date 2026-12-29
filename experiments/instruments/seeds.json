@@ -1,0 +1,35 @@
+[
+  {
+    "length": 1,
+    "tested": 1,
+    "best": 4,
+    "winners": []
+  },
+  {
+    "length": 2,
+    "tested": 1,
+    "best": 5,
+    "winners": []
+  },
+  {
+    "length": 3,
+    "tested": 2,
+    "best": 6,
+    "winners": []
+  },
+  {
+    "length": 4,
+    "tested": 4,
+    "best": 7,
+    "winners": []
+  },
+  {
+    "length": 5,
+    "tested": 8,
+    "best": 8,
+    "winners": [
+      "10111",
+      "11101"
+    ]
+  }
+]

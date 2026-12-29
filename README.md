@@ -38,6 +38,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 17 · Which observations deserve another check?](experiments/revalidate/README.md)** Learn a verification schedule from historical failures and test what it misses when the causes change.
 
+**[Experiment 18 · Where would you put a second sensor?](experiments/instruments/README.md)** Choose when and where to observe a hidden cellular automaton, then compare observation with controlled preparation.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
