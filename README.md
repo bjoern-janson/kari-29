@@ -48,6 +48,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 22 · Does a wider strip settle alternation?](experiments/horizon/README.md)** Replay two closed walks that keep alternation ambiguous through 33 cells and check where they break.
 
+**[Experiment 23 · What does the single seed rule out?](experiments/seed/README.md)** Change the right half at 524,288 possible starts and bound how many left neighborhoods can support alternation.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

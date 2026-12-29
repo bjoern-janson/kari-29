@@ -1,0 +1,58 @@
+[
+  {
+    "length": 33,
+    "candidates": 1,
+    "solutions": []
+  },
+  {
+    "length": 32,
+    "candidates": 5,
+    "solutions": []
+  },
+  {
+    "length": 31,
+    "candidates": 10,
+    "solutions": []
+  },
+  {
+    "length": 30,
+    "candidates": 19,
+    "solutions": []
+  },
+  {
+    "length": 29,
+    "candidates": 25,
+    "solutions": []
+  },
+  {
+    "length": 28,
+    "candidates": 40,
+    "solutions": []
+  },
+  {
+    "length": 27,
+    "candidates": 51,
+    "solutions": []
+  },
+  {
+    "length": 26,
+    "candidates": 78,
+    "solutions": []
+  },
+  {
+    "length": 25,
+    "candidates": 107,
+    "solutions": [
+      {
+        "start": 14046,
+        "right": 516,
+        "left_center": 16419951543532122159
+      },
+      {
+        "start": 366478,
+        "right": 5636,
+        "left_center": 6071012206850421284
+      }
+    ]
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "phases": [
+    {
+      "phase": 0,
+      "signatures": 156,
+      "matching_starts": 0
+    },
+    {
+      "phase": 1,
+      "signatures": 115,
+      "matching_starts": 0
+    }
+  ],
+  "maximum": 25,
+  "solutions": [
+    {
+      "start": 14046,
+      "right_inputs_of_24_bits": 316668
+    },
+    {
+      "start": 366478,
+      "right_inputs_of_24_bits": 49536
+    }
+  ],
+  "histogram_by_bits": [
+    0,
+    131434,
+    131256,
+    98377,
+    65465,
+    32695,
+    24497,
+    14353,
+    10030,
+    6068,
+    4029,
+    2366,
+    1526,
+    859,
+    536,
+    290,
+    210,
+    130,
+    71,
+    43,
+    20,
+    16,
+    7,
+    6,
+    2,
+    2
+  ]
+}
