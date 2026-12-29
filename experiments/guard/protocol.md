@@ -1,0 +1,3 @@
+# Experiment 31 · Can we forget histories that cannot threaten the bound?
+
+Score reconstructed sites +1 for white and −6 for black. Test the ceiling 14. Compare saturating the score at a fixed lower floor against merging only when the remaining length cannot reach 15 even with all white. Reuse Experiment 29's examples, including its 31-white segment. Look for an analytic failure of clipping and derive the scope of any safe merge. Test every compatible prefix to a finite horizon beyond 511 using Experiment 25's right-strip graph. Record work and how close to the ceiling a path can get after a deep excursion. Separate a bounded-horizon certificate from any infinite claim.

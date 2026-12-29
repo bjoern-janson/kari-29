@@ -64,6 +64,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 30 · Does keeping the deficit repair the representation?](experiments/balance/README.md)** Replay histories with identical charge and 24 matching updates that require opposite next cells.
 
+**[Experiment 31 · Can we forget histories that cannot threaten the bound?](experiments/guard/README.md)** Classify all alternating reconstructions that stay above −7 and check recovery through a finite horizon.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

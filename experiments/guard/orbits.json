@@ -1,0 +1,266 @@
+[
+  {
+    "first": 0,
+    "word": 192238,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 257774,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 196334,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 261870,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 192494,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 258030,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 245742,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 244670,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 261054,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 257982,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 245694,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 196542,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 192254,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 257790,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 245502,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 196350,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 261886,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 244734,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 195582,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 0,
+    "word": 261118,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 2,
+    "peak": 1,
+    "example": [
+      0,
+      "011"
+    ]
+  },
+  {
+    "first": 14,
+    "word": 245743,
+    "states": 1,
+    "repeat_from": null,
+    "longest": 3,
+    "peak": 2,
+    "example": [
+      14,
+      "0011"
+    ]
+  },
+  {
+    "first": 42,
+    "word": 245743,
+    "states": 256,
+    "repeat_from": 42,
+    "longest": 17,
+    "peak": 8,
+    "example": [
+      2870,
+      "000000001100000101"
+    ]
+  }
+]

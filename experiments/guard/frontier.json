@@ -1,0 +1,82 @@
+[
+  {
+    "horizon": 256,
+    "floor": -6,
+    "expanded": 298,
+    "leaves": 1,
+    "discarded": 67,
+    "max_width": 3,
+    "peak": 8,
+    "first_peak": 190,
+    "longest_off_tile": 12,
+    "witness": [
+      0,
+      183,
+      194
+    ]
+  },
+  {
+    "horizon": 511,
+    "floor": -6,
+    "expanded": 590,
+    "leaves": 1,
+    "discarded": 131,
+    "max_width": 3,
+    "peak": 8,
+    "first_peak": 190,
+    "longest_off_tile": 12,
+    "witness": [
+      0,
+      183,
+      194
+    ]
+  },
+  {
+    "horizon": 585,
+    "floor": -6,
+    "expanded": 675,
+    "leaves": 1,
+    "discarded": 149,
+    "max_width": 3,
+    "peak": 8,
+    "first_peak": 190,
+    "longest_off_tile": 12,
+    "witness": [
+      0,
+      183,
+      194
+    ]
+  },
+  {
+    "horizon": 596,
+    "floor": -6,
+    "expanded": 686,
+    "leaves": 1,
+    "discarded": 152,
+    "max_width": 3,
+    "peak": 8,
+    "first_peak": 190,
+    "longest_off_tile": 12,
+    "witness": [
+      0,
+      183,
+      194
+    ]
+  },
+  {
+    "horizon": 600,
+    "floor": -6,
+    "expanded": 690,
+    "leaves": 1,
+    "discarded": 153,
+    "max_width": 3,
+    "peak": 8,
+    "first_peak": 190,
+    "longest_off_tile": 12,
+    "witness": [
+      0,
+      183,
+      194
+    ]
+  }
+]
