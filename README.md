@@ -34,6 +34,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 15 · Can a learner revise its own dependency assumptions?](experiments/revision/README.md)** Start with no known dependencies, test for contradictions and measure when a locally successful model fails.
 
+**[Experiment 16 · Wrong model or changing world?](experiments/drift/README.md)** Test whether replaying observations can separate an incomplete theory from an unannounced law change.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
