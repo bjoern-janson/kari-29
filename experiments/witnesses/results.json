@@ -1,0 +1,308 @@
+{
+  "rule30": [
+    {
+      "ticks": 256,
+      "low": 55,
+      "high": 54,
+      "old_low": 31,
+      "old_high": 15
+    },
+    {
+      "ticks": 1024,
+      "low": 154,
+      "high": 161,
+      "old_low": 127,
+      "old_high": 63
+    },
+    {
+      "ticks": 4096,
+      "low": 511,
+      "high": 512,
+      "old_low": 508,
+      "old_high": 253
+    },
+    {
+      "ticks": 16384,
+      "low": 2003,
+      "high": 2004,
+      "old_low": 1985,
+      "old_high": 1014
+    },
+    {
+      "ticks": 65536,
+      "low": 7509,
+      "high": 7507,
+      "old_low": 7269,
+      "old_high": 3983
+    },
+    {
+      "ticks": 262144,
+      "low": 24237,
+      "high": 24176,
+      "old_low": 20794,
+      "old_high": 14517
+    },
+    {
+      "ticks": 524288,
+      "low": 40365,
+      "high": 40330,
+      "old_low": 28392,
+      "old_high": 25710
+    }
+  ],
+  "rule90": [
+    {
+      "ticks": 256,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 1024,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 4096,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 16384,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 65536,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 262144,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 524288,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    }
+  ],
+  "rule150": [
+    {
+      "ticks": 256,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 1024,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 4096,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 16384,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 65536,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 262144,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    },
+    {
+      "ticks": 524288,
+      "low": 1,
+      "high": 1,
+      "old_low": 1,
+      "old_high": 1
+    }
+  ],
+  "thue_morse": [
+    {
+      "ticks": 256,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 1024,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 4096,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 16384,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 65536,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 262144,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    },
+    {
+      "ticks": 524288,
+      "low": 2,
+      "high": 2,
+      "old_low": 2,
+      "old_high": 2
+    }
+  ],
+  "squares": [
+    {
+      "ticks": 256,
+      "low": 12,
+      "high": 15,
+      "old_low": 8,
+      "old_high": 6
+    },
+    {
+      "ticks": 1024,
+      "low": 21,
+      "high": 27,
+      "old_low": 20,
+      "old_high": 6
+    },
+    {
+      "ticks": 4096,
+      "low": 45,
+      "high": 51,
+      "old_low": 38,
+      "old_high": 6
+    },
+    {
+      "ticks": 16384,
+      "low": 88,
+      "high": 101,
+      "old_low": 38,
+      "old_high": 6
+    },
+    {
+      "ticks": 65536,
+      "low": 177,
+      "high": 202,
+      "old_low": 38,
+      "old_high": 6
+    },
+    {
+      "ticks": 262144,
+      "low": 355,
+      "high": 406,
+      "old_low": 38,
+      "old_high": 6
+    },
+    {
+      "ticks": 524288,
+      "low": 409,
+      "high": 578,
+      "old_low": 38,
+      "old_high": 6
+    }
+  ],
+  "random": [
+    {
+      "ticks": 256,
+      "low": 55,
+      "high": 51,
+      "old_low": 31,
+      "old_high": 15
+    },
+    {
+      "ticks": 1024,
+      "low": 155,
+      "high": 160,
+      "old_low": 126,
+      "old_high": 63
+    },
+    {
+      "ticks": 4096,
+      "low": 507,
+      "high": 511,
+      "old_low": 504,
+      "old_high": 255
+    },
+    {
+      "ticks": 16384,
+      "low": 1998,
+      "high": 2000,
+      "old_low": 1980,
+      "old_high": 1015
+    },
+    {
+      "ticks": 65536,
+      "low": 7486,
+      "high": 7490,
+      "old_low": 7233,
+      "old_high": 3957
+    },
+    {
+      "ticks": 262144,
+      "low": 24150,
+      "high": 24197,
+      "old_low": 20664,
+      "old_high": 14513
+    },
+    {
+      "ticks": 524288,
+      "low": 40450,
+      "high": 40299,
+      "old_low": 28348,
+      "old_high": 25876
+    }
+  ]
+}

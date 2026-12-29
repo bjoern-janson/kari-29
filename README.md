@@ -42,6 +42,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 19 · Can a build learn to skip time?](experiments/shortcuts/README.md)** Certify direct cell queries for 241 rules and bound the memory needed to read Rule 30 time indices.
 
+**[Experiment 20 · Can we force unbounded memory?](experiments/witnesses/README.md)** Measure exact finite predictor sizes for Rule 30 in both digit orders and test the argument on the square indicator.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
