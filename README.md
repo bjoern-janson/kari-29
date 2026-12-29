@@ -56,6 +56,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 26 · Does the strip growth exponent vanish?](experiments/entropy/README.md)** Measure 28 widths and prove convergence to the infinite-right-half growth rate under forced alternation.
 
+**[Experiment 27 · How many initial black cells does an alternating future force?](experiments/inverse/README.md)** Reconstruct exact minimum left-side counts for 1–240 flips and characterize the infinite question by boundedness.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
