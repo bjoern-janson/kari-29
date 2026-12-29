@@ -52,6 +52,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 24 · Can an alternating tail fit a finite left edge?](experiments/edge/README.md)** Bound consecutive center flips for every row with at most 120 cells of left support.
 
+**[Experiment 25 · Does alternation require unbounded left support?](experiments/support/README.md)** Track 20 right cells over time and constrain the left neighbor of any hypothetical alternating tail.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
