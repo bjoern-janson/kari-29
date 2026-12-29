@@ -1,0 +1,27 @@
+[
+  {
+    "ticks": 256,
+    "low_first": 31,
+    "high_first": 15
+  },
+  {
+    "ticks": 1024,
+    "low_first": 127,
+    "high_first": 63
+  },
+  {
+    "ticks": 4096,
+    "low_first": 508,
+    "high_first": 253
+  },
+  {
+    "ticks": 16384,
+    "low_first": 1985,
+    "high_first": 1014
+  },
+  {
+    "ticks": 65536,
+    "low_first": 7269,
+    "high_first": 3983
+  }
+]
