@@ -1,0 +1,3 @@
+# Experiment 26 · Does the strip growth exponent vanish?
+
+Measure the asymptotic growth rate of distinct implied left-neighbor histories per update under a forced alternating center, with free input at the far right. Sweep consecutive widths from one through at least 20 and extend as resources permit. Isolate recurrent behavior, determinize the output language, and certify finite-width spectral bounds by positive integer weights. Check the original width-20 construction and small cases. Prove what the limit represents, and distinguish zero entropy from eventual periodicity. No extrapolation treated as proof.

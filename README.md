@@ -54,6 +54,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 25 · Does alternation require unbounded left support?](experiments/support/README.md)** Track 20 right cells over time and constrain the left neighbor of any hypothetical alternating tail.
 
+**[Experiment 26 · Does the strip growth exponent vanish?](experiments/entropy/README.md)** Measure 28 widths and prove convergence to the infinite-right-half growth rate under forced alternation.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

@@ -1,0 +1,198 @@
+{
+  "1": {
+    "states": 5,
+    "branching_components": 1,
+    "lower": 1272019649,
+    "upper": 1272019650,
+    "bits": 0.34712096
+  },
+  "2": {
+    "states": 6,
+    "branching_components": 1,
+    "lower": 1272019649,
+    "upper": 1272019650,
+    "bits": 0.34712096
+  },
+  "3": {
+    "states": 7,
+    "branching_components": 1,
+    "lower": 1272019649,
+    "upper": 1272019650,
+    "bits": 0.34712096
+  },
+  "4": {
+    "states": 19,
+    "branching_components": 1,
+    "lower": 1238611216,
+    "upper": 1238611217,
+    "bits": 0.30872342
+  },
+  "5": {
+    "states": 27,
+    "branching_components": 1,
+    "lower": 1192928625,
+    "upper": 1192928626,
+    "bits": 0.25450773
+  },
+  "6": {
+    "states": 59,
+    "branching_components": 1,
+    "lower": 1165333182,
+    "upper": 1165333183,
+    "bits": 0.2207425
+  },
+  "7": {
+    "states": 64,
+    "branching_components": 1,
+    "lower": 1139678697,
+    "upper": 1139678698,
+    "bits": 0.18862715
+  },
+  "8": {
+    "states": 87,
+    "branching_components": 1,
+    "lower": 1131396125,
+    "upper": 1131396126,
+    "bits": 0.17810414
+  },
+  "9": {
+    "states": 122,
+    "branching_components": 1,
+    "lower": 1118178753,
+    "upper": 1118178754,
+    "bits": 0.16115084
+  },
+  "10": {
+    "states": 221,
+    "branching_components": 1,
+    "lower": 1115789863,
+    "upper": 1115789864,
+    "bits": 0.15806535
+  },
+  "11": {
+    "states": 376,
+    "branching_components": 1,
+    "lower": 1103876134,
+    "upper": 1103876135,
+    "bits": 0.1425783
+  },
+  "12": {
+    "states": 462,
+    "branching_components": 2,
+    "lower": 1093473799,
+    "upper": 1093473800,
+    "bits": 0.12891865
+  },
+  "13": {
+    "states": 597,
+    "branching_components": 1,
+    "lower": 1092262408,
+    "upper": 1092262409,
+    "bits": 0.1273195
+  },
+  "14": {
+    "states": 935,
+    "branching_components": 1,
+    "lower": 1088309945,
+    "upper": 1088309946,
+    "bits": 0.12208949
+  },
+  "15": {
+    "states": 1227,
+    "branching_components": 1,
+    "lower": 1082893420,
+    "upper": 1082893421,
+    "bits": 0.11489126
+  },
+  "16": {
+    "states": 1123,
+    "branching_components": 2,
+    "lower": 1076085100,
+    "upper": 1076085101,
+    "bits": 0.10579218
+  },
+  "17": {
+    "states": 1793,
+    "branching_components": 2,
+    "lower": 1070024926,
+    "upper": 1070024927,
+    "bits": 0.0976444
+  },
+  "18": {
+    "states": 2228,
+    "branching_components": 2,
+    "lower": 1066056907,
+    "upper": 1066056908,
+    "bits": 0.09228445
+  },
+  "19": {
+    "states": 2692,
+    "branching_components": 2,
+    "lower": 1059772037,
+    "upper": 1059772038,
+    "bits": 0.08375397
+  },
+  "20": {
+    "states": 3049,
+    "branching_components": 2,
+    "lower": 1054042315,
+    "upper": 1054042316,
+    "bits": 0.07593279
+  },
+  "21": {
+    "states": 2256,
+    "branching_components": 3,
+    "lower": 1050287780,
+    "upper": 1050287781,
+    "bits": 0.07078468
+  },
+  "22": {
+    "states": 3107,
+    "branching_components": 3,
+    "lower": 1048710686,
+    "upper": 1048710687,
+    "bits": 0.06861673
+  },
+  "23": {
+    "states": 3993,
+    "branching_components": 3,
+    "lower": 1048129485,
+    "upper": 1048129486,
+    "bits": 0.06781696
+  },
+  "24": {
+    "states": 6682,
+    "branching_components": 3,
+    "lower": 1047076510,
+    "upper": 1047076511,
+    "bits": 0.06636686
+  },
+  "25": {
+    "states": 9781,
+    "branching_components": 4,
+    "lower": 1046366956,
+    "upper": 1046366957,
+    "bits": 0.06538889
+  },
+  "26": {
+    "states": 16773,
+    "branching_components": 4,
+    "lower": 1045258861,
+    "upper": 1045258863,
+    "bits": 0.06386028
+  },
+  "27": {
+    "states": 22243,
+    "branching_components": 3,
+    "lower": 1043494701,
+    "upper": 1043494702,
+    "bits": 0.06142328
+  },
+  "28": {
+    "states": 34899,
+    "branching_components": 3,
+    "lower": 1043251355,
+    "upper": 1043251356,
+    "bits": 0.0610868
+  }
+}
