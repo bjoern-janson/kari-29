@@ -1,0 +1,7 @@
+# Experiment 14 · Can we synthesize from partial observations?
+
+Before running the census, fix the five-site one law of Experiment 13. One query returns ten force bits at a chosen ten-bit input. Count distinct queries, never bits. The learner receives a point-query callback. Reference values are reserved for the evaluator. No node identities, gate formulas or grouping are passed. From the previous study we assume each output depends on at most six unknown coordinates. Repeat with a looser bound of seven. These are structural priors. This is query efficiency, not a speed benchmark.
+
+Compare two policies on seeds 0 through 31 with common permutations. Random queries without replacement. Active starts with the same order, then once each output has a unique compatible candidate support, chooses an unqueried input filling the most missing projected cells. Break ties in the original order. Stop only when every compatible support at each output is fully observed and agrees on all inputs. Record first unique supports, total queries, and exhaustive held-out errors. Check success at 128 and 256 queries.
+
+Use seed 0 active at six to synthesize C++ using the previous grammar from the inferred function, test all unseen inputs, and check every ordered pair. For a limitation control, flip one output bit at the first unqueried input of that trial. This adversarial choice demonstrates indistinguishability, not an estimated failure frequency. Audit whether the initial assumptions can be relaxed.

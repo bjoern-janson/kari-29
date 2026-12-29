@@ -30,6 +30,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 13 · Recovering a circuit from behavior](experiments/synthesis/README.md)** Infer Boolean features from anonymous truth tables and test generated C++ against full lookup and a hand-written circuit.
 
+**[Experiment 14 · How many observations buy an exact circuit?](experiments/partial/README.md)** Recover the five-site law from partial queries and test when the stopping certificate fails.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
