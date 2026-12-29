@@ -20,6 +20,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 08 · When the link breaks](experiments/concern/README.md)** Can a stale estimate of personal gain mimic costly help and respect for refusal after separation?
 
+**[Experiment 09 · How much memory does prediction need?](experiments/bit/README.md)** Exhaust every predictor with up to three memory states on a one-bit world. Test what a perfect forecast leaves unknown.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
