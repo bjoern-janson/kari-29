@@ -1,0 +1,3 @@
+# Experiment 30 · Does keeping the deficit repair the representation?
+
+Search for distinct feasible reconstructions at the same length and starting phase with identical exact charge, recent left bits and Experiment 25 right-strip state. Require different possible next bits. Replay real examples rather than treating graph survival as feasibility. Measure how much one more bit of causal information repairs and whether the repair survives another step. Compare charge-only and richer keys on the same histories. Distinguish insufficiency for exact prediction from insufficiency for a bound on total charge.

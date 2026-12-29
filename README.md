@@ -62,6 +62,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 29 · Can a weighted graph certify bounded savings?](experiments/potential/README.md)** Test two finite-memory representations, exhibit a false positive cycle and certify a restricted periodic bound.
 
+**[Experiment 30 · Does keeping the deficit repair the representation?](experiments/balance/README.md)** Replay histories with identical charge and 24 matching updates that require opposite next cells.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
