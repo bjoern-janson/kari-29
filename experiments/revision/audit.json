@@ -1,0 +1,67 @@
+{
+  "forced": {
+    "pre": 124,
+    "after": 252,
+    "after_neighbors": 1023,
+    "queries": 129,
+    "second_exception": 5,
+    "patch_errors": 0,
+    "alternative_errors": 1
+  },
+  "base-active": {
+    "missed_locations": 28194,
+    "total_locations": 32768
+  },
+  "base-random": {
+    "missed_locations": 20076,
+    "total_locations": 32768
+  },
+  "exception-active": {
+    "median_zero_query": 538.0,
+    "range": [
+      44,
+      1020
+    ]
+  },
+  "exception-random": {
+    "median_zero_query": 502.0,
+    "range": [
+      46,
+      1019
+    ]
+  },
+  "patch_errors_by_seed": [
+    0,
+    6,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2,
+    0,
+    6,
+    0,
+    0,
+    2,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    14,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ]
+}

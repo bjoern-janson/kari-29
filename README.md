@@ -32,6 +32,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 14 · How many observations buy an exact circuit?](experiments/partial/README.md)** Recover the five-site law from partial queries and test when the stopping certificate fails.
 
+**[Experiment 15 · Can a learner revise its own dependency assumptions?](experiments/revision/README.md)** Start with no known dependencies, test for contradictions and measure when a locally successful model fails.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
