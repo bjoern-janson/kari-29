@@ -1,0 +1,3 @@
+# Experiment 28 · Why seven, and can departures save unbounded weight?
+
+With alternating center and unrestricted initial right half, compare b(n) to ceil(n/7). Search temporal cycles by reconstructing spatial columns, including both phases. Try all compatible neighbor words at short even temporal periods. Distinguish exact classifications from cutoffs. Look for an infinite family with strictly smaller density, or a mechanism limiting savings. Extend the finite weight comparison beyond 240 by pruning with Experiment 25's graph and validate any proposed upper witnesses by literal forward simulation. Never infer an asymptotic result from a finite plateau.

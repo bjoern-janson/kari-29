@@ -58,6 +58,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 27 · How many initial black cells does an alternating future force?](experiments/inverse/README.md)** Reconstruct exact minimum left-side counts for 1–240 flips and characterize the infinite question by boundedness.
 
+**[Experiment 28 · Why seven?](experiments/seven/README.md)** Classify fully repeating rows with an alternating center through temporal period 48 and bound departures from the seven-site tile through 511 flips.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
