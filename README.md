@@ -60,6 +60,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 28 · Why seven?](experiments/seven/README.md)** Classify fully repeating rows with an alternating center through temporal period 48 and bound departures from the seven-site tile through 511 flips.
 
+**[Experiment 29 · Can a weighted graph certify bounded savings?](experiments/potential/README.md)** Test two finite-memory representations, exhibit a false positive cycle and certify a restricted periodic bound.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.

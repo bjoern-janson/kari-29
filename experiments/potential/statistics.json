@@ -1,0 +1,24 @@
+{
+  "white": {
+    "trial": 13,
+    "start": 3763,
+    "end": 3794,
+    "charge": 31,
+    "black": 0
+  },
+  "segment": {
+    "trial": 13,
+    "start": 3763,
+    "end": 3794,
+    "charge": 31,
+    "black": 0
+  },
+  "prefix": {
+    "trial": 372,
+    "start": 0,
+    "end": 16,
+    "charge": 2,
+    "black": 2
+  },
+  "distinct": 7997
+}

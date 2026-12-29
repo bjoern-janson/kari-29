@@ -1,0 +1,3 @@
+# Experiment 29 · Can a weighted graph certify bounded savings?
+
+Charge +1 per white site and −6 per black site as the initial row is reconstructed to the left. Test for positive cycles in (i) a graph retaining a finite number of ticks per column with an unconstrained final tick, (ii) exact temporal cycles, and (iii) finite spatial context on genuine alternating examples. Seek an explicit potential on restricted graphs and test any positive cycles against unprojected histories. Distinguish total deficit from the largest increase on a segment. Preserve all exclusions and controls. No finite sweep alone proves boundedness.
