@@ -36,6 +36,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 16 · Wrong model or changing world?](experiments/drift/README.md)** Test whether replaying observations can separate an incomplete theory from an unannounced law change.
 
+**[Experiment 17 · Which observations deserve another check?](experiments/revalidate/README.md)** Learn a verification schedule from historical failures and test what it misses when the causes change.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
