@@ -22,6 +22,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 09 · How much memory does prediction need?](experiments/bit/README.md)** Exhaust every predictor with up to three memory states on a one-bit world. Test what a perfect forecast leaves unknown.
 
+**[Experiment 10 · What does a better representation buy?](experiments/leverage/README.md)** Count exact labelled cycles on six sites by grouping states under relabelling.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
@@ -92,7 +94,7 @@ node cli.js step -168 start.json | node cli.js step 168
 node cli.js flip 0 1 start.json | node cli.js trace 8
 ```
 
-The JS suite compares both time directions to matrix multiplication for every small state, samples larger systems and checks replay, branching, invalid inputs, saved results and witness periods. The Python check uses sets of neighbors and reverse traversal to verify the cycle histograms. It does not check the browser or the intervention table. Exhaustive enumeration stops at five sites because six would already require 1,073,741,824 states per law. Interactive play supports 2–8 sites. CLI steps run one at a time with no general fast-forward shortcut.
+The JS suite compares both time directions to matrix multiplication for every small state, samples larger systems and checks replay, branching, invalid inputs, saved results and witness periods. The Python check uses sets of neighbors and reverse traversal to verify the cycle histograms. It does not check the browser or the intervention table. The original direct survey stops at five sites. Experiment 10 extends the CLI census to six sites, representing 1,073,741,824 states per law. Interactive play supports 2–8 sites. CLI steps run one at a time with no general fast-forward shortcut.
 
 ## Snapshot format
 

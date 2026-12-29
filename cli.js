@@ -20,7 +20,7 @@ function main([cmd,...args]) {
   if (cmd==='new' && args.length===4) {
     return emit(snapshot(model(integer(args[0]),args[1]),args.slice(2).map(integer)));
   }
-  if (cmd==='census' && args.length===2) return emit(census(integer(args[0]),args[1]));
+  if (cmd==='census' && args.length===2) return emit(integer(args[0])===6 ? require('./experiments/leverage/census').run(6,args[1]).result : census(integer(args[0]),args[1]));
   const required = cmd==='flip' ? 2 : 1;
   if (!['step','trace','flip'].includes(cmd) || ![required,required+1].includes(args.length))
     throw Error(help);
