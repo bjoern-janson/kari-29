@@ -1,0 +1,2832 @@
+{
+  "H": 8,
+  "snapshots": 4096,
+  "price": 40,
+  "laws": [
+    {
+      "name": "odd",
+      "diagnostic": {
+        "unique": 2076,
+        "misses": 1766,
+        "uniqueMisses": 1032,
+        "topLoss": 61820,
+        "bestLoss": 57600,
+        "randomLoss": 61632
+      },
+      "rows": {
+        "2/0": {
+          "budget": 2,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58860
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/0.5": {
+          "budget": 2,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 60552
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 60468
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 63360
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/1": {
+          "budget": 2,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 63360
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 63,
+              "unused": 17,
+              "total": 63360
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 63360
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/2": {
+          "budget": 2,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "3/0": {
+          "budget": 3,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58035
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56016
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56695
+            },
+            "benefit": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56764
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/0.5": {
+          "budget": 3,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 60552
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/1": {
+          "budget": 3,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 63,
+              "unused": 17,
+              "total": 60552
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 60468
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 81,
+              "unused": 39,
+              "total": 63360
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/2": {
+          "budget": 3,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 63360
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 63360
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "4/0": {
+          "budget": 4,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55500
+            },
+            "connectivity": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 51615
+            },
+            "risk": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 54438
+            },
+            "benefit": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 54541
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/0.5": {
+          "budget": 4,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 58035
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 56016
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 56695
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 58860
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/1": {
+          "budget": 4,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 63,
+              "unused": 17,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 81,
+              "unused": 39,
+              "total": 60552
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/2": {
+          "budget": 4,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 126,
+              "unused": 34,
+              "total": 63360
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 60468
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        }
+      }
+    },
+    {
+      "name": "one",
+      "diagnostic": {
+        "unique": 2076,
+        "misses": 1766,
+        "uniqueMisses": 1032,
+        "topLoss": 61820,
+        "bestLoss": 57600,
+        "randomLoss": 61632
+      },
+      "rows": {
+        "2/0": {
+          "budget": 2,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58860
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/0.5": {
+          "budget": 2,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 60552
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 60468
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 63360
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/1": {
+          "budget": 2,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 63360
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 63,
+              "unused": 17,
+              "total": 63360
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 63360
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "2/2": {
+          "budget": 2,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60528
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66024
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60403.2
+            }
+          },
+          "oracle": 47628,
+          "zero": 63360
+        },
+        "3/0": {
+          "budget": 3,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58035
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56016
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56695
+            },
+            "benefit": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56764
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/0.5": {
+          "budget": 3,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 60552
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/1": {
+          "budget": 3,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 63,
+              "unused": 17,
+              "total": 60552
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 60468
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 81,
+              "unused": 39,
+              "total": 63360
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "3/2": {
+          "budget": 3,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 59016
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64960
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 58659.6
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 63360
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 63360
+            }
+          },
+          "oracle": 37686,
+          "zero": 63360
+        },
+        "4/0": {
+          "budget": 4,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55500
+            },
+            "connectivity": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 51615
+            },
+            "risk": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 54438
+            },
+            "benefit": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 54541
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/0.5": {
+          "budget": 4,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 58035
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 56016
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 56695
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 58860
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/1": {
+          "budget": 4,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 60300
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 63,
+              "unused": 17,
+              "total": 58252
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 58840
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 81,
+              "unused": 39,
+              "total": 60552
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        },
+        "4/2": {
+          "budget": 4,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 56934
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60972
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 55838.4
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 61528
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 126,
+              "unused": 34,
+              "total": 63360
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 60468
+            }
+          },
+          "oracle": 27672,
+          "zero": 63360
+        }
+      }
+    },
+    {
+      "name": "any",
+      "diagnostic": {
+        "unique": 2496,
+        "misses": 1592,
+        "uniqueMisses": 936,
+        "topLoss": 73447.6,
+        "bestLoss": 69258,
+        "randomLoss": 74014
+      },
+      "rows": {
+        "2/0": {
+          "budget": 2,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71980
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73354
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 72160.8
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71346
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69280
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69860
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69844
+            }
+          },
+          "oracle": 59236,
+          "zero": 75144
+        },
+        "2/0.5": {
+          "budget": 2,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71980
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73354
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 72160.8
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 73864
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 72554
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 72442
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 75144
+            }
+          },
+          "oracle": 59236,
+          "zero": 75144
+        },
+        "2/1": {
+          "budget": 2,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71980
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73354
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 72160.8
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 75144
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 63,
+              "unused": 17,
+              "total": 75144
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 75144
+            }
+          },
+          "oracle": 59236,
+          "zero": 75144
+        },
+        "2/2": {
+          "budget": 2,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71980
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73354
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 72160.8
+            }
+          },
+          "oracle": 59236,
+          "zero": 75144
+        },
+        "3/0": {
+          "budget": 3,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 68682
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71126
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69098.4
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 67962
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 65676
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66004
+            },
+            "benefit": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66015
+            }
+          },
+          "oracle": 47434,
+          "zero": 75144
+        },
+        "3/0.5": {
+          "budget": 3,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 68682
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71126
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69098.4
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 71346
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 69280
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 69860
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 72414
+            }
+          },
+          "oracle": 47434,
+          "zero": 75144
+        },
+        "3/1": {
+          "budget": 3,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 68682
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71126
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69098.4
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 73864
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 63,
+              "unused": 17,
+              "total": 72554
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 72442
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 81,
+              "unused": 39,
+              "total": 75144
+            }
+          },
+          "oracle": 47434,
+          "zero": 75144
+        },
+        "3/2": {
+          "budget": 3,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 68682
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71126
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 69098.4
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 75144
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 75144
+            }
+          },
+          "oracle": 47434,
+          "zero": 75144
+        },
+        "4/0": {
+          "budget": 4,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63024
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66282
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63220.8
+            },
+            "volatility": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 61250
+            },
+            "connectivity": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60643
+            },
+            "risk": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60033
+            },
+            "benefit": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 60261
+            }
+          },
+          "oracle": 34591,
+          "zero": 75144
+        },
+        "4/0.5": {
+          "budget": 4,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63024
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66282
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63220.8
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 67962
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 65676
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 66004
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 69844
+            }
+          },
+          "oracle": 34591,
+          "zero": 75144
+        },
+        "4/1": {
+          "budget": 4,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63024
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66282
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63220.8
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 71346
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 63,
+              "unused": 17,
+              "total": 69280
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 69860
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 81,
+              "unused": 39,
+              "total": 72414
+            }
+          },
+          "oracle": 34591,
+          "zero": 75144
+        },
+        "4/2": {
+          "budget": 4,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63024
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 66282
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 63220.8
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 73864
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 126,
+              "unused": 34,
+              "total": 75144
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 72442
+            }
+          },
+          "oracle": 34591,
+          "zero": 75144
+        }
+      }
+    },
+    {
+      "name": "even",
+      "diagnostic": {
+        "unique": 2028,
+        "misses": 2144,
+        "uniqueMisses": 1212,
+        "topLoss": 77812,
+        "bestLoss": 70944,
+        "randomLoss": 76480
+      },
+      "rows": {
+        "2/0": {
+          "budget": 2,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78336
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 79904
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 77209.6
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 76876
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 72204
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75308
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 74894
+            }
+          },
+          "oracle": 57520,
+          "zero": 80256
+        },
+        "2/0.5": {
+          "budget": 2,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78336
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 79904
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 77209.6
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 76560
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 75320
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 75476
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 80256
+            }
+          },
+          "oracle": 57520,
+          "zero": 80256
+        },
+        "2/1": {
+          "budget": 2,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78336
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 79904
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 77209.6
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 80256
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 63,
+              "unused": 17,
+              "total": 80256
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 80256
+            }
+          },
+          "oracle": 57520,
+          "zero": 80256
+        },
+        "2/2": {
+          "budget": 2,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78336
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 79904
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 77209.6
+            }
+          },
+          "oracle": 57520,
+          "zero": 80256
+        },
+        "3/0": {
+          "budget": 3,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75648
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78268
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75645.6
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 74526
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71268
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73872
+            },
+            "benefit": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 74205
+            }
+          },
+          "oracle": 48510,
+          "zero": 80256
+        },
+        "3/0.5": {
+          "budget": 3,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75648
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78268
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75645.6
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 76876
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 72204
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 75308
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 75672
+            }
+          },
+          "oracle": 48510,
+          "zero": 80256
+        },
+        "3/1": {
+          "budget": 3,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75648
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78268
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75645.6
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 76560
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 63,
+              "unused": 17,
+              "total": 75320
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 75476
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 81,
+              "unused": 39,
+              "total": 80256
+            }
+          },
+          "oracle": 48510,
+          "zero": 80256
+        },
+        "3/2": {
+          "budget": 3,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75648
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 78268
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 75645.6
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 80256
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 80256
+            }
+          },
+          "oracle": 48510,
+          "zero": 80256
+        },
+        "4/0": {
+          "budget": 4,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73504
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73304
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70988.8
+            },
+            "volatility": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 71588
+            },
+            "connectivity": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 64748
+            },
+            "risk": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70730
+            },
+            "benefit": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70939
+            }
+          },
+          "oracle": 34872,
+          "zero": 80256
+        },
+        "4/0.5": {
+          "budget": 4,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73504
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73304
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70988.8
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 74526
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 71268
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 73872
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 74894
+            }
+          },
+          "oracle": 34872,
+          "zero": 80256
+        },
+        "4/1": {
+          "budget": 4,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73504
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73304
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70988.8
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 76876
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 63,
+              "unused": 17,
+              "total": 72204
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 75308
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 81,
+              "unused": 39,
+              "total": 75672
+            }
+          },
+          "oracle": 34872,
+          "zero": 80256
+        },
+        "4/2": {
+          "budget": 4,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73504
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 73304
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 70988.8
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 76560
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 126,
+              "unused": 34,
+              "total": 80256
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 75476
+            }
+          },
+          "oracle": 34872,
+          "zero": 80256
+        }
+      }
+    },
+    {
+      "name": "idle",
+      "diagnostic": {
+        "unique": 0,
+        "misses": 0,
+        "uniqueMisses": 0,
+        "topLoss": 0,
+        "bestLoss": 0,
+        "randomLoss": 0
+      },
+      "rows": {
+        "2/0": {
+          "budget": 2,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "2/0.5": {
+          "budget": 2,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 0
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "2/1": {
+          "budget": 2,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 63,
+              "unused": 17,
+              "total": 0
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "2/2": {
+          "budget": 2,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 2,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "3/0": {
+          "budget": 3,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "benefit": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "3/0.5": {
+          "budget": 3,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 0
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "3/1": {
+          "budget": 3,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 1,
+              "overhead": 63,
+              "unused": 17,
+              "total": 0
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            },
+            "benefit": {
+              "links": 0,
+              "overhead": 81,
+              "unused": 39,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "3/2": {
+          "budget": 3,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 3,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 0
+            },
+            "risk": {
+              "links": 0,
+              "overhead": 102,
+              "unused": 18,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "4/0": {
+          "budget": 4,
+          "scale": 0,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "risk": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "benefit": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "4/0.5": {
+          "budget": 4,
+          "scale": 0.5,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 3,
+              "overhead": 31.5,
+              "unused": 8.5,
+              "total": 0
+            },
+            "risk": {
+              "links": 3,
+              "overhead": 25.5,
+              "unused": 14.5,
+              "total": 0
+            },
+            "benefit": {
+              "links": 2,
+              "overhead": 40.5,
+              "unused": 39.5,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "4/1": {
+          "budget": 4,
+          "scale": 1,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 2,
+              "overhead": 63,
+              "unused": 17,
+              "total": 0
+            },
+            "risk": {
+              "links": 2,
+              "overhead": 51,
+              "unused": 29,
+              "total": 0
+            },
+            "benefit": {
+              "links": 1,
+              "overhead": 81,
+              "unused": 39,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        },
+        "4/2": {
+          "budget": 4,
+          "scale": 2,
+          "policies": {
+            "fixed": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "rotation": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "random": {
+              "links": 4,
+              "overhead": 0,
+              "unused": 0,
+              "total": 0
+            },
+            "volatility": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 0
+            },
+            "connectivity": {
+              "links": 0,
+              "overhead": 126,
+              "unused": 34,
+              "total": 0
+            },
+            "risk": {
+              "links": 1,
+              "overhead": 102,
+              "unused": 18,
+              "total": 0
+            }
+          },
+          "oracle": 0,
+          "zero": 0
+        }
+      }
+    }
+  ]
+}

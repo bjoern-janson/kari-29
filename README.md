@@ -24,6 +24,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 10 · What does a better representation buy?](experiments/leverage/README.md)** Count exact labelled cycles on six sites by grouping states under relabelling.
 
+**[Experiment 11 · Where should the simulator spend precision?](experiments/fidelity/README.md)** Compare influence, approximation error and the cost of choosing across every four-site snapshot.
+
 ## Try it
 
 [Download the repository](https://github.com/bjoern-janson/universe-generator/archive/refs/heads/main.zip), extract the folder and open **index.html** in a modern browser. Keep the files together. No server, packages or account required.
