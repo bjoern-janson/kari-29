@@ -1,0 +1,614 @@
+[
+  {
+    "seed": 0,
+    "entry": {
+      "word": "bona",
+      "definition": [
+        "bone",
+        "tesu",
+        "bone"
+      ],
+      "estimated_net": 229
+    },
+    "before": 805,
+    "after": 425,
+    "bill": 15,
+    "novel_before": 3823,
+    "novel_after": 2229,
+    "random_after": 425,
+    "random_novel": 2229
+  },
+  {
+    "seed": 1,
+    "entry": {
+      "word": "lanu",
+      "definition": [
+        "pisa",
+        "zasa"
+      ],
+      "estimated_net": 102
+    },
+    "before": 431,
+    "after": 317,
+    "bill": 14,
+    "novel_before": 2302,
+    "novel_after": 1784,
+    "random_after": 355,
+    "random_novel": 1995
+  },
+  {
+    "seed": 2,
+    "entry": {
+      "word": "zani",
+      "definition": [
+        "tinu",
+        "tinu",
+        "sane"
+      ],
+      "estimated_net": 55
+    },
+    "before": 335,
+    "after": 253,
+    "bill": 15,
+    "novel_before": 1975,
+    "novel_after": 1593,
+    "random_after": 304,
+    "random_novel": 1660
+  },
+  {
+    "seed": 3,
+    "entry": {
+      "word": "kari",
+      "definition": [
+        "ziro",
+        "sano",
+        "liro",
+        "ziro",
+        "liro"
+      ],
+      "estimated_net": 75
+    },
+    "before": 394,
+    "after": 262,
+    "bill": 17,
+    "novel_before": 2161,
+    "novel_after": 1571,
+    "random_after": 287,
+    "random_novel": 1618
+  },
+  {
+    "seed": 4,
+    "entry": {
+      "word": "kase",
+      "definition": [
+        "kera",
+        "kera",
+        "base"
+      ],
+      "estimated_net": 25
+    },
+    "before": 272,
+    "after": 230,
+    "bill": 15,
+    "novel_before": 1634,
+    "novel_after": 1500,
+    "random_after": 230,
+    "random_novel": 1500
+  },
+  {
+    "seed": 5,
+    "entry": {
+      "word": "susa",
+      "definition": [
+        "sere",
+        "zuru"
+      ],
+      "estimated_net": 135
+    },
+    "before": 498,
+    "after": 342,
+    "bill": 14,
+    "novel_before": 2735,
+    "novel_after": 2002,
+    "random_after": 420,
+    "random_novel": 2287
+  },
+  {
+    "seed": 6,
+    "entry": {
+      "word": "line",
+      "definition": [
+        "tisi",
+        "tisi",
+        "tisi",
+        "tasa"
+      ],
+      "estimated_net": 50
+    },
+    "before": 328,
+    "after": 267,
+    "bill": 16,
+    "novel_before": 2018,
+    "novel_after": 1625,
+    "random_after": 285,
+    "random_novel": 1526
+  },
+  {
+    "seed": 7,
+    "entry": {
+      "word": "tuni",
+      "definition": [
+        "binu",
+        "binu",
+        "koso"
+      ],
+      "estimated_net": 117
+    },
+    "before": 442,
+    "after": 324,
+    "bill": 15,
+    "novel_before": 2819,
+    "novel_after": 1887,
+    "random_after": 290,
+    "random_novel": 2017
+  },
+  {
+    "seed": 8,
+    "entry": {
+      "word": "lona",
+      "definition": [
+        "biri",
+        "bare",
+        "biri",
+        "bare",
+        "biri"
+      ],
+      "estimated_net": 203
+    },
+    "before": 656,
+    "after": 340,
+    "bill": 17,
+    "novel_before": 3512,
+    "novel_after": 2052,
+    "random_after": 400,
+    "random_novel": 2264
+  },
+  {
+    "seed": 9,
+    "entry": {
+      "word": "basi",
+      "definition": [
+        "tero",
+        "pasu",
+        "pusi",
+        "pasu"
+      ],
+      "estimated_net": 77
+    },
+    "before": 397,
+    "after": 279,
+    "bill": 16,
+    "novel_before": 2217,
+    "novel_after": 1670,
+    "random_after": 311,
+    "random_novel": 1669
+  },
+  {
+    "seed": 10,
+    "entry": {
+      "word": "biri",
+      "definition": [
+        "tasu",
+        "lesa",
+        "peno",
+        "lesa"
+      ],
+      "estimated_net": 44
+    },
+    "before": 308,
+    "after": 226,
+    "bill": 16,
+    "novel_before": 1896,
+    "novel_after": 1526,
+    "random_after": 256,
+    "random_novel": 1615
+  },
+  {
+    "seed": 11,
+    "entry": {
+      "word": "lisu",
+      "definition": [
+        "mosa",
+        "tari"
+      ],
+      "estimated_net": 125
+    },
+    "before": 431,
+    "after": 294,
+    "bill": 14,
+    "novel_before": 2984,
+    "novel_after": 2089,
+    "random_after": 294,
+    "random_novel": 2089
+  },
+  {
+    "seed": 12,
+    "entry": {
+      "word": "tora",
+      "definition": [
+        "kori",
+        "kori",
+        "kori",
+        "tose"
+      ],
+      "estimated_net": 53
+    },
+    "before": 298,
+    "after": 223,
+    "bill": 16,
+    "novel_before": 1880,
+    "novel_after": 1621,
+    "random_after": 226,
+    "random_novel": 1572
+  },
+  {
+    "seed": 13,
+    "entry": {
+      "word": "zese",
+      "definition": [
+        "pusu",
+        "pusu",
+        "zani",
+        "zani"
+      ],
+      "estimated_net": 38
+    },
+    "before": 352,
+    "after": 266,
+    "bill": 16,
+    "novel_before": 2110,
+    "novel_after": 1626,
+    "random_after": 257,
+    "random_novel": 1680
+  },
+  {
+    "seed": 14,
+    "entry": {
+      "word": "sino",
+      "definition": [
+        "muna",
+        "bare"
+      ],
+      "estimated_net": 56
+    },
+    "before": 385,
+    "after": 301,
+    "bill": 14,
+    "novel_before": 2172,
+    "novel_after": 1752,
+    "random_after": 301,
+    "random_novel": 1752
+  },
+  {
+    "seed": 15,
+    "entry": {
+      "word": "sere",
+      "definition": [
+        "sone",
+        "bare",
+        "pira"
+      ],
+      "estimated_net": 23
+    },
+    "before": 273,
+    "after": 223,
+    "bill": 15,
+    "novel_before": 1885,
+    "novel_after": 1581,
+    "random_after": 223,
+    "random_novel": 1665
+  },
+  {
+    "seed": 16,
+    "entry": {
+      "word": "zini",
+      "definition": [
+        "pusa",
+        "beno"
+      ],
+      "estimated_net": 122
+    },
+    "before": 503,
+    "after": 361,
+    "bill": 14,
+    "novel_before": 2977,
+    "novel_after": 2082,
+    "random_after": 357,
+    "random_novel": 2082
+  },
+  {
+    "seed": 17,
+    "entry": {
+      "word": "bone",
+      "definition": [
+        "kene",
+        "bore"
+      ],
+      "estimated_net": 31
+    },
+    "before": 317,
+    "after": 253,
+    "bill": 14,
+    "novel_before": 1675,
+    "novel_after": 1466,
+    "random_after": 305,
+    "random_novel": 1598
+  },
+  {
+    "seed": 18,
+    "entry": {
+      "word": "mera",
+      "definition": [
+        "zaro",
+        "taro",
+        "taro",
+        "zeru",
+        "taro"
+      ],
+      "estimated_net": 39
+    },
+    "before": 272,
+    "after": 245,
+    "bill": 17,
+    "novel_before": 1550,
+    "novel_after": 1389,
+    "random_after": 205,
+    "random_novel": 1372
+  },
+  {
+    "seed": 19,
+    "entry": {
+      "word": "bane",
+      "definition": [
+        "manu",
+        "bani"
+      ],
+      "estimated_net": 133
+    },
+    "before": 489,
+    "after": 347,
+    "bill": 14,
+    "novel_before": 2804,
+    "novel_after": 2002,
+    "random_after": 347,
+    "random_novel": 2002
+  },
+  {
+    "seed": 20,
+    "entry": {
+      "word": "zini",
+      "definition": [
+        "pise",
+        "pise",
+        "bese",
+        "bese",
+        "bese"
+      ],
+      "estimated_net": 43
+    },
+    "before": 270,
+    "after": 218,
+    "bill": 17,
+    "novel_before": 1655,
+    "novel_after": 1465,
+    "random_after": 218,
+    "random_novel": 1465
+  },
+  {
+    "seed": 21,
+    "entry": {
+      "word": "tuso",
+      "definition": [
+        "pusa",
+        "sonu"
+      ],
+      "estimated_net": 47
+    },
+    "before": 341,
+    "after": 273,
+    "bill": 14,
+    "novel_before": 2152,
+    "novel_after": 1665,
+    "random_after": 316,
+    "random_novel": 2054
+  },
+  {
+    "seed": 22,
+    "entry": {
+      "word": "toni",
+      "definition": [
+        "muro",
+        "muro",
+        "kuna"
+      ],
+      "estimated_net": 85
+    },
+    "before": 407,
+    "after": 269,
+    "bill": 15,
+    "novel_before": 2795,
+    "novel_after": 1943,
+    "random_after": 287,
+    "random_novel": 1941
+  },
+  {
+    "seed": 23,
+    "entry": {
+      "word": "bonu",
+      "definition": [
+        "mani",
+        "mani",
+        "pana"
+      ],
+      "estimated_net": 133
+    },
+    "before": 495,
+    "after": 337,
+    "bill": 15,
+    "novel_before": 2933,
+    "novel_after": 1983,
+    "random_after": 365,
+    "random_novel": 2315
+  },
+  {
+    "seed": 24,
+    "entry": {
+      "word": "pase",
+      "definition": [
+        "base",
+        "teni",
+        "teni"
+      ],
+      "estimated_net": 59
+    },
+    "before": 326,
+    "after": 239,
+    "bill": 15,
+    "novel_before": 2005,
+    "novel_after": 1624,
+    "random_after": 294,
+    "random_novel": 1698
+  },
+  {
+    "seed": 25,
+    "entry": {
+      "word": "bisa",
+      "definition": [
+        "bani",
+        "sesu",
+        "sose"
+      ],
+      "estimated_net": 43
+    },
+    "before": 327,
+    "after": 228,
+    "bill": 15,
+    "novel_before": 1972,
+    "novel_after": 1609,
+    "random_after": 294,
+    "random_novel": 1589
+  },
+  {
+    "seed": 26,
+    "entry": {
+      "word": "lora",
+      "definition": [
+        "sasi",
+        "sinu"
+      ],
+      "estimated_net": 65
+    },
+    "before": 400,
+    "after": 319,
+    "bill": 14,
+    "novel_before": 2246,
+    "novel_after": 1778,
+    "random_after": 346,
+    "random_novel": 1902
+  },
+  {
+    "seed": 27,
+    "entry": {
+      "word": "konu",
+      "definition": [
+        "meru",
+        "meru",
+        "kuru"
+      ],
+      "estimated_net": 59
+    },
+    "before": 348,
+    "after": 254,
+    "bill": 15,
+    "novel_before": 1960,
+    "novel_after": 1639,
+    "random_after": 293,
+    "random_novel": 1660
+  },
+  {
+    "seed": 28,
+    "entry": {
+      "word": "zuna",
+      "definition": [
+        "tere",
+        "kusa"
+      ],
+      "estimated_net": 40
+    },
+    "before": 327,
+    "after": 263,
+    "bill": 14,
+    "novel_before": 1919,
+    "novel_after": 1597,
+    "random_after": 313,
+    "random_novel": 1731
+  },
+  {
+    "seed": 29,
+    "entry": {
+      "word": "lusa",
+      "definition": [
+        "tora",
+        "misu",
+        "tora",
+        "tora"
+      ],
+      "estimated_net": 62
+    },
+    "before": 367,
+    "after": 270,
+    "bill": 16,
+    "novel_before": 1962,
+    "novel_after": 1586,
+    "random_after": 317,
+    "random_novel": 1548
+  },
+  {
+    "seed": 30,
+    "entry": {
+      "word": "pisi",
+      "definition": [
+        "tasa",
+        "bura",
+        "meru",
+        "meru"
+      ],
+      "estimated_net": 44
+    },
+    "before": 348,
+    "after": 261,
+    "bill": 16,
+    "novel_before": 2063,
+    "novel_after": 1613,
+    "random_after": 280,
+    "random_novel": 1607
+  },
+  {
+    "seed": 31,
+    "entry": {
+      "word": "kono",
+      "definition": [
+        "lani",
+        "kosa"
+      ],
+      "estimated_net": 63
+    },
+    "before": 385,
+    "after": 269,
+    "bill": 14,
+    "novel_before": 1992,
+    "novel_after": 1588,
+    "random_after": 301,
+    "random_novel": 1611
+  }
+]
