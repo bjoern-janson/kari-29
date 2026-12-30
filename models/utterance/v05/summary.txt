@@ -1,0 +1,18 @@
+positive accuracy shuffled mean words worst best 0.86304 0.24832 14.53125 0.82031 0.91602
+correct accuracy shuffled mean words worst best 0.86331 0.24789 14.96875 0.82031 0.91602
+random accuracy shuffled mean words worst best 0.86691 0.24866 15.37500 0.82031 0.91406
+fixed accuracy shuffled mean words worst best 0.85117 0.24316 14.46875 0.79297 0.90820
+broken accuracy shuffled mean words worst best 0.24875 0.25058 29.50000 0.20312 0.29102
+correct vs positive
+difference, paired SE, wins/ties/losses +0.00027 0.00243 30 2 32
+correct vs random
+difference, paired SE, wins/ties/losses -0.00360 0.00230 25 2 37
+correct vs fixed
+difference, paired SE, wins/ties/losses +0.01215 0.00249 48 1 15
+replay positive 0.86115
+replay correct 0.85748
+replay random 0.85828
+replay correct vs positive
+difference, paired SE, wins/ties/losses -0.00366 0.00109 15 12 37
+replay correct vs random
+difference, paired SE, wins/ties/losses -0.00079 0.00108 22 13 29

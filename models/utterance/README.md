@@ -1,5 +1,6 @@
 # Utterance · A first model for inventing language
 
+[Utterance v0.5 · The Mirror](v05/README.md) tests simultaneous learning with private views and includes a MusicTax ledger audit.
 [Utterance v0.4 · The stranger without a name](v04/README.md) removes partner identities and tests anonymous adaptation.
 [Utterance v0.3 · Babel](v03/README.md) tests stranger adaptation and partner memory.
 [Utterance v0.2 · Before language](v02/README.md) tests communication without the shared transformation class.

@@ -76,6 +76,7 @@ This is a finite mathematical universe. The only changing data are two successiv
 **[Utterance v0.2 · Before language](models/utterance/v02/README.md)** Two agents learn one-bit conventions from shared outcomes in the reversible graph.
 **[Utterance v0.3 · Babel](models/utterance/v03/README.md)** Test whether agents can adapt to strangers using team outcomes and reuse conventions when partners return.
 **[Utterance v0.4 · The stranger without a name](models/utterance/v04/README.md)** Remove partner identities and separate behavioral recognition from personal identity.
+**[Utterance v0.5 · The Mirror](models/utterance/v05/README.md)** Let both learners develop a vocabulary for private views and measure the value of corrections.
 
 ## Try it
 

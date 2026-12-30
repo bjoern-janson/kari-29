@@ -1,0 +1,16 @@
+Seed 0. Display names only. Counts show uses and correct interpretations.
+word origin A_uses A_hits B_uses B_hits
+biri A 14 13 21 16
+sisu A 22 20 17 16
+zaru A 19 17 23 21
+lusa A 16 15 17 14
+zure A 21 20 24 19
+tari A 26 24 16 13
+keno A 16 13 19 15
+bari A 19 15 17 11
+bini A 19 18 20 16
+kuno A 11 10 9 9
+lori B 16 12 17 15
+penu B 17 17 14 13
+zosa B 17 15 20 17
+zura B 23 18 22 21

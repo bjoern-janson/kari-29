@@ -1,0 +1,84 @@
+{
+  "commit": "699bb43bb857e4395dd3cd7ba079b01c8955f407",
+  "blob": "00387985231c145e744f82823b290f88db415765",
+  "records": 573,
+  "approved": {
+    "n": 513,
+    "paired": 507,
+    "changed": 120,
+    "changes_with_evidence": 47,
+    "changes_with_ranking": 15
+  },
+  "provenance": {
+    "accepted_split_working_roster": {
+      "n": 6,
+      "paired": 6,
+      "changed": 6,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "category_acceptance_and_implicit_track_approval": {
+      "n": 2,
+      "paired": 2,
+      "changed": 2,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "category_adoption_implicitly_accepted": {
+      "n": 4,
+      "paired": 1,
+      "changed": 1,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "explicit_category_creation_and_membership_confirmation": {
+      "n": 2,
+      "paired": 2,
+      "changed": 2,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "explicit_user": {
+      "n": 68,
+      "paired": 68,
+      "changed": 54,
+      "changes_with_evidence": 31,
+      "changes_with_ranking": 9
+    },
+    "explicit_user_category_creation_and_membership_confirmation": {
+      "n": 2,
+      "paired": 2,
+      "changed": 2,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "explicit_user_playlist_screenshot": {
+      "n": 26,
+      "paired": 26,
+      "changed": 0,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "implicit_approval": {
+      "n": 386,
+      "paired": 383,
+      "changed": 36,
+      "changes_with_evidence": 16,
+      "changes_with_ranking": 6
+    },
+    "revision_implicitly_approved": {
+      "n": 3,
+      "paired": 3,
+      "changed": 3,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    },
+    "revision_or_split_implicitly_approved": {
+      "n": 14,
+      "paired": 14,
+      "changed": 14,
+      "changes_with_evidence": 0,
+      "changes_with_ranking": 0
+    }
+  }
+}
