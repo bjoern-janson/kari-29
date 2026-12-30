@@ -70,6 +70,8 @@ This is a finite mathematical universe. The only changing data are two successiv
 
 **[Experiment 33 · How far can a disturbance travel through the tile?](experiments/delay/README.md)** Verify an 854-tick delay and a sharp 44-tick minimum increment for long delays that survive another tile.
 
+**[Experiment 34 · The death of a convention](experiments/norm/README.md)** Test whether public knowledge and repeated reports change which signals a community uses.
+
 **[Model 01 · Utterance](models/utterance/README.md)** Two agents invent words for changes, learn each other’s word order and shorten recurring phrases.
 
 ## Try it
