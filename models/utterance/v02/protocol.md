@@ -1,0 +1,7 @@
+# Utterance v0.2 · Before language
+
+Two agents act in resettable four-site odd-law worlds. Each gets an opaque reading, sends a simultaneous binary pulse to the other, then decides whether to toggle one link in the new frame. Reward is the count of controlled links left clear. No payment for communication. No edge names, graph rules, action transformations or teacher labels reach a learner.
+
+Use 128 seeded pairs, private permutations of 16 readings, withholding a regular quarter of joint readings and all their underlying world states. Train via eight alternating best-response sweeps per agent on resettable training scenes. Each learner tries all eight local plans per reading against its fixed partner. Keep ties if possible. No partner model is supplied. Train silent controls on the same scenes. Freeze before testing.
+
+Primary outcome is fraction of pairs clearing both links on every held-out scene. Also report per-link accuracy and joint success. Intervene on the channel by muting, exchanging pulse values, and replacing pulses by draws from the sender's marginal distribution. Compare with strangers via the same physical scenes routed through each agent's own sensors. Decode a pulse only after training. Count exact agreements with a private parity distinction up to polarity, and measure whether flipping a pulse changes an action. Do not equate signaling with natural language, intention or general intelligence.

@@ -73,6 +73,7 @@ This is a finite mathematical universe. The only changing data are two successiv
 **[Experiment 34 · The death of a convention](experiments/norm/README.md)** Test whether public knowledge and repeated reports change which signals a community uses.
 
 **[Model 01 · Utterance](models/utterance/README.md)** Two agents invent words for changes, learn each other’s word order and shorten recurring phrases.
+**[Utterance v0.2 · Before language](models/utterance/v02/README.md)** Two agents learn one-bit conventions from shared outcomes in the reversible graph.
 
 ## Try it
 
