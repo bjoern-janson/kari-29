@@ -1,0 +1,7 @@
+# Utterance v0.4 · The stranger without a name
+
+Remove partner IDs. In each trial a focal learner encounters frozen v0.2 partners. Test both directions separately. Only one side adapts at a time to isolate identification. No private partner readings, schedule, change flags, polarity labels, names or shared history keys are available. Encounter boundaries are supplied. The focal agent may invert either wire and sees the team reward. It tries to learn response profiles from scratch. The four available interventions are supplied. The number of profiles and their scores are not.
+
+Run all 64 held-out agents in each role through two independently shuffled tours of all 64 opposite-role agents, six fresh scenes per meeting. Compare persistent profiles to starting over each meeting and to the unchanged policy. Measure first-turn, six-turn and final-turn success, full-grid success of the final recommendation, profile counts and recognition of a known behavior. Report all cases and the subset trained and tested only with perfect source policies. Challenge any table assuming deterministic scores with imperfect partners.
+
+Test identity separately. Count exact behavioral duplicates and compute the identification ceiling for a uniform stranger. Construct matched worlds where an old partner's emitted convention changes or a new partner replaces it. Check equality over every context and wire intervention. Finally test recovery from an unannounced within-meeting change. Never treat recognizing a response profile as recognizing an individual.

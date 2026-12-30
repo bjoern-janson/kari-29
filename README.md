@@ -75,6 +75,7 @@ This is a finite mathematical universe. The only changing data are two successiv
 **[Model 01 · Utterance](models/utterance/README.md)** Two agents invent words for changes, learn each other’s word order and shorten recurring phrases.
 **[Utterance v0.2 · Before language](models/utterance/v02/README.md)** Two agents learn one-bit conventions from shared outcomes in the reversible graph.
 **[Utterance v0.3 · Babel](models/utterance/v03/README.md)** Test whether agents can adapt to strangers using team outcomes and reuse conventions when partners return.
+**[Utterance v0.4 · The stranger without a name](models/utterance/v04/README.md)** Remove partner identities and separate behavioral recognition from personal identity.
 
 ## Try it
 

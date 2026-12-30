@@ -1,0 +1,256 @@
+{
+  "classes": [
+    [
+      10,
+      15,
+      17,
+      18
+    ],
+    [
+      10,
+      15,
+      17,
+      18
+    ]
+  ],
+  "perfect": {
+    "meetings_per_tour": 7200,
+    "profiles_after_each_tour": [
+      {
+        "4": 120
+      },
+      {
+        "4": 120
+      }
+    ],
+    "memory": [
+      {
+        "hits": [
+          1876,
+          5166,
+          6901,
+          6840,
+          7200,
+          7200
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      },
+      {
+        "hits": [
+          1876,
+          5408,
+          7200,
+          7200,
+          7200,
+          7200
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      }
+    ],
+    "fresh": [
+      {
+        "hits": [
+          1876,
+          1792,
+          1792,
+          1740,
+          7200,
+          7200
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      },
+      {
+        "hits": [
+          1876,
+          1792,
+          1792,
+          1740,
+          7200,
+          7200
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      }
+    ],
+    "frozen": [
+      {
+        "hits": [
+          1876,
+          1876,
+          1876,
+          1876,
+          1876,
+          1876
+        ],
+        "perfect_grid": 1876,
+        "unique_correct_profile": 0
+      },
+      {
+        "hits": [
+          1876,
+          1876,
+          1876,
+          1876,
+          1876,
+          1876
+        ],
+        "perfect_grid": 1876,
+        "unique_correct_profile": 0
+      }
+    ]
+  },
+  "all": {
+    "meetings_per_tour": 8192,
+    "profiles_after_each_tour": [
+      {
+        "3": 1,
+        "4": 5,
+        "5": 34,
+        "6": 57,
+        "7": 25,
+        "8": 2,
+        "9": 1,
+        "10": 1,
+        "12": 1,
+        "13": 1
+      },
+      {
+        "3": 1,
+        "5": 10,
+        "6": 38,
+        "7": 42,
+        "8": 26,
+        "9": 7,
+        "10": 1,
+        "12": 2,
+        "14": 1
+      }
+    ],
+    "memory": [
+      {
+        "hits": [
+          2157,
+          5299,
+          7144,
+          7083,
+          7464,
+          7460
+        ],
+        "perfect_grid": 7101,
+        "unique_correct_profile": 6978
+      },
+      {
+        "hits": [
+          2136,
+          5260,
+          7080,
+          7455,
+          7494,
+          7470
+        ],
+        "perfect_grid": 7101,
+        "unique_correct_profile": 6984
+      }
+    ],
+    "fresh": [
+      {
+        "hits": [
+          2157,
+          2034,
+          2032,
+          1963,
+          7676,
+          7526
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      },
+      {
+        "hits": [
+          2136,
+          2046,
+          2053,
+          1992,
+          7671,
+          7556
+        ],
+        "perfect_grid": 7200,
+        "unique_correct_profile": 7200
+      }
+    ],
+    "frozen": [
+      {
+        "hits": [
+          2157,
+          2147,
+          2157,
+          2149,
+          2130,
+          2152
+        ],
+        "perfect_grid": 1876,
+        "unique_correct_profile": 0
+      },
+      {
+        "hits": [
+          2136,
+          2138,
+          2129,
+          2148,
+          2130,
+          2148
+        ],
+        "perfect_grid": 1876,
+        "unique_correct_profile": 0
+      }
+    ]
+  },
+  "change": {
+    "trials": 7200,
+    "hits": [
+      0,
+      3668,
+      7200,
+      7200,
+      7200,
+      7200
+    ],
+    "example": {
+      "focal": 64,
+      "role": 0,
+      "old": 64,
+      "replacement": 66,
+      "scores": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "actions": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
