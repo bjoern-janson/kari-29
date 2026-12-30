@@ -1,5 +1,6 @@
 # Utterance · A first model for inventing language
 
+[Utterance v0.3 · Babel](v03/README.md) tests stranger adaptation and partner memory.
 [Utterance v0.2 · Before language](v02/README.md) tests communication without the shared transformation class.
 Two agents must tell each other how to change a scene. They see the same four lamps through different private wiring and polarity. They can demonstrate a change in a jointly observed scene. They start without shared words or a translation between their displays.
 

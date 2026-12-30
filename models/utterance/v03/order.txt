@@ -1,0 +1,4 @@
+global third turn perfect sources, first grid, home return, stranger return
+min [2013 2013    1  896] max [2568 2568    6 1213] mean [2308.0625 2308.0625    3.3125 1042.9375]
+indexed third turn perfect sources, first grid, home return, stranger return
+min [3540 3540   62 3750] max [3540 3540   62 3786] mean [3540.    3540.      62.    3766.125]
